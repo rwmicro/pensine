@@ -7,7 +7,6 @@ date: "2026-02-10"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/02-Communication/Argot-Slang]]"]
 niveau: "Parler comme on parle"
 ---
-
 # Betawi (Dialecte de Jakarta)
 
 > Le **Betawi** est le dialecte originel de Jakarta, parlé par les Orang Betawi (peuple natif de Jakarta). Il a fortement influencé le **bahasa gaul** (argot indonésien) moderne. Beaucoup de termes "slang Jakarta" viennent du Betawi.

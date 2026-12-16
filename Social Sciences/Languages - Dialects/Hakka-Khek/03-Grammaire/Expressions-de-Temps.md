@@ -15,7 +15,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/03-Grammaire/Stru
 |--------------|---------------|
 | Today        | kinyit        |
 | Yesterday    | chu punyit    |
-
 ### General Time
 | English          | Hakka         |
 |------------------|---------------|

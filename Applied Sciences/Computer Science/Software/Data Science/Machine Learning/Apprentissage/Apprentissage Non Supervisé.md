@@ -6,9 +6,7 @@ tags: [sciences-appliquées, informatique, data-science, machine-learning, appre
 date: "2026-02-22"
 prerequis: ["[[Machine Learning]]", "[[Feature Engineering et Prétraitement]]"]
 ---
-
 # Apprentissage Non Supervisé
-
 L'apprentissage **non supervisé** est un type d'apprentissage où l'on ne dispose **d'aucune étiquette** (label). Le modèle doit découvrir par lui-même la **structure cachée** des données.
 
 ```mermaid

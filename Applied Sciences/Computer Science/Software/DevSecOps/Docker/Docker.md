@@ -7,7 +7,6 @@ date: "2026-02-04"
 parcours: "DevSecOps : conteneurs, CI/CD et sécurité"
 parcours-description: "De Docker à Kubernetes et à leur sécurisation, puis GitLab CI/CD et le pipeline DevSecOps."
 ---
-
 # Docker
 
 « Ça marche sur ma machine. » Pendant des décennies, cette phrase a résumé le cauchemar du déploiement : une application qui tourne chez le développeur plante en production, parce que la version de Python, une bibliothèque système ou une variable d'environnement n'est pas la même. En 2013, une petite société de PaaS, dotCloud, présente à la conférence PyCon un outil interne qu'elle vient de libérer : **Docker**. L'idée est empruntée au transport maritime. Comme le conteneur standard a permis de charger n'importe quelle marchandise sur n'importe quel navire, Docker emballe une application avec tout ce dont elle a besoin, bibliothèques, configuration, système de fichiers, dans un **conteneur** qui s'exécute de la même façon partout.

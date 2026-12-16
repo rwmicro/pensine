@@ -10,19 +10,19 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/04-Vocabulaire/Mo
 
 ## Basic Numbers (0-10)
 
-| English | Hakka/Khek          | Dialect Notes                               |
-| ------- | ------------------- | ------------------------------------------- |
-| 0       | khung [WK] / lang   |                                             |
-| 1       | jit [WK] / yit      | jit everywhere in Pontianak sources; yit elsewhere |
+| English | Hakka/Khek          | Dialect Notes                                                |
+| ------- | ------------------- | ------------------------------------------------------------ |
+| 0       | khung [WK] / lang   |                                                              |
+| 1       | jit [WK] / yit      | jit everywhere in Pontianak; yit elsewhere                   |
 | 2       | nyi [WK] / liong    | nyi as a digit; liong before a classifier or unit, see below |
-| 3       | sam [WK]            |                                             |
-| 4       | si [WK] / shi       | Both spellings used                         |
-| 5       | eng [PTK] / ng      | eng in Pontianak; ng in other varieties |
-| 6       | liuk [WK]           |                                             |
-| 7       | chit [WK] / tjit    | Spelling variations                         |
-| 8       | pat [WK]            |                                             |
-| 9       | kiu [WK] / khiu (九) |                                             |
-| 10      | sip [WK]            | ship alternative spelling                   |
+| 3       | sam [WK]            |                                                              |
+| 4       | si [WK] / shi       | Both spellings used                                          |
+| 5       | eng [PTK] / ng      | eng in Pontianak; ng in other varieties                      |
+| 6       | liuk [WK]           |                                                              |
+| 7       | chit [WK] / tjit    | Spelling variations                                          |
+| 8       | pat [WK]            |                                                              |
+| 9       | kiu [WK] / khiu (九) |                                                              |
+| 10      | sip [WK]            | ship alternative spelling                                    |
 
 ## Teens (11-19)
 

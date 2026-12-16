@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, devsecops, terraform]
 date: "2025-05-04"
 prerequis: ["[[Applied Sciences/Computer Science/Software/DevSecOps/Docker/Docker]]"]
 ---
-
 # Terraform — Fiche Technique
 
 Terraform (HashiCorp) est un outil d'**Infrastructure as Code** (IaC) qui permet de provisionner et gérer des ressources cloud de manière déclarative et reproductible.

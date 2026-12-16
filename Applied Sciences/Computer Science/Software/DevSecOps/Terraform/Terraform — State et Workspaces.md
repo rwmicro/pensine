@@ -6,8 +6,7 @@ tags: [sciences-appliquées, informatique, devsecops, terraform]
 date: "2026-03-20"
 prerequis: ["[[DevSecOps/Terraform/Fiche technique]]"]
 ---
-
-# Terraform — State et Workspaces
+# Terraform - State et Workspaces
 
 Le **state** est le cœur de Terraform : il mappe les ressources déclarées dans le code aux ressources réelles dans le cloud. Comprendre le state est indispensable pour travailler en équipe et éviter les catastrophes.
 

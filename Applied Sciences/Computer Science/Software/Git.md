@@ -5,7 +5,6 @@ subdomain: "Computer Science"
 tags: [sciences-appliquées, informatique]
 date: "2026-02-16"
 ---
-
 # Git - Système de contrôle de version
 
 En avril 2005, les développeurs du noyau Linux perdent du jour au lendemain l'outil avec lequel ils travaillaient, BitKeeper, dont l'éditeur retire la licence gratuite. Linus Torvalds décide d'écrire son propre outil. En une dizaine de jours, il a un prototype capable de gérer le code du noyau ; il l'appelle **Git**. Vingt ans plus tard, c'est l'outil de gestion de versions de presque tous les projets logiciels du monde.

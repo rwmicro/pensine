@@ -71,10 +71,10 @@ The most common way to form yes/no questions is to add **mo** at the end of a st
 
 **[Verb] + pau + mang?** = Have you [verb] yet?
 
-| Question              | English Translation          |
-|-----------------------|------------------------------|
-| Nyi sit pau mang?     | Have you eaten?              |
-| Sit ho kopi mang?     | Have you had coffee?         |
+| Question          | English Translation  |
+| ----------------- | -------------------- |
+| Nyi sit pau mang? | Have you eaten?      |
+| Sit ho kopi mang? | Have you had coffee? |
 
 **Responses:**
 - **[Verb] pau** = Already [verb]

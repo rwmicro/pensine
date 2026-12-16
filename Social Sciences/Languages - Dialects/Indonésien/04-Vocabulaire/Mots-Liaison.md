@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Themes/Technologie]]"]
 niveau: "Former des mots"
 ---
-
 # Mots de liaison (Kata Penghubung)
 
 Les mots de liaison relient les idées : avec eux, on passe de phrases isolées (« Il pleut. Je reste. ») à un discours (« Il pleut, *jadi* je reste »). La colonne « Courant » donne le mot de la conversation, la colonne « Formel » son équivalent écrit quand il diffère.

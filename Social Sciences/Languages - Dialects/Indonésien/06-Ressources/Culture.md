@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/05-Culture/Pontianak]]"]
 niveau: "Îles et cultures"
 ---
-
 # Culture Indonésienne (Budaya Indonesia)
 
 La langue indonésienne est imprégnée de valeurs sociales : respect de l'âge, recherche de l'harmonie, entraide. Les connaître aide à choisir les bons mots, et surtout à comprendre ce qui n'est pas dit.

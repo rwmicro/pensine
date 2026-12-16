@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/06-Ressources/Culture]]"]
 niveau: "Îles et cultures"
 ---
-
 # Histoire de l'Indonésie (Sejarah Indonesia)
 
 Cette fiche situe les grandes étapes de l'histoire indonésienne, utiles pour comprendre la langue (emprunts sanskrits, arabes, néerlandais) et l'unité nationale construite autour du *bahasa Indonesia*.

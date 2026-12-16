@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/06-Ressources/Histoire]]"]
 niveau: "Îles et cultures"
 ---
-
 # Fêtes et Jours Fériés en Indonésie (Hari Libur Nasional)
 
 L'Indonésie reconnaît six religions officielles : le calendrier des jours fériés en reflète la diversité. Plusieurs dates (fêtes musulmanes, Nyepi, Vesak, Nouvel An chinois) suivent un calendrier lunaire et changent chaque année.

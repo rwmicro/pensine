@@ -6,20 +6,17 @@ tags: [sciences-appliquées, informatique]
 date: "2025-01-15"
 prerequis: ["[[Applied Sciences/Computer Science/Software/Algorithmique/Complexité et Big O]]"]
 ---
-
 # Plateformes d'Entraînement
 
 Sites pour pratiquer la programmation, les algorithmes, le DevOps et le développement web.
 
-
 ## Algorithmique & Coding
 
-| Site | Niveau | Contenu |
-|------|--------|---------|
-| [LeetCode](https://leetcode.com/) | Débutant → Avancé | Algorithmes, entretiens techniques |
-| [HackerRank](https://www.hackerrank.com/) | Débutant → Intermédiaire | Challenges par langage |
-| [Codewars](https://www.codewars.com/) | Tous niveaux | Katas progressifs |
-| [Exercism](https://exercism.org/) | Débutant → Intermédiaire | Exercices avec mentors |
+| Site                                      | Niveau                   | Contenu                            |
+| ----------------------------------------- | ------------------------ | ---------------------------------- |
+| [LeetCode](https://leetcode.com/)         | Débutant → Avancé        | Algorithmes, entretiens techniques |
+| [Codewars](https://www.codewars.com/)     | Tous niveaux             | Katas progressifs                  |
+| [Exercism](https://exercism.org/)         | Débutant → Intermédiaire | Exercices avec mentors             |
 
 ## Développement Web
 
@@ -54,13 +51,11 @@ Sites pour pratiquer la programmation, les algorithmes, le DevOps et le dévelop
 | [PicoCTF](https://picoctf.org/)                       | CTF orienté pédagogie, idéal pour l'initiation                |
 | [OverTheWire](https://overthewire.org/wargames/)      | Wargames Linux/shell — Bandit pour les débutants              |
 | [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Cours gratuits sur les vulnérabilités web (par les créateurs de Burp Suite) |
-
 ## Renseignement et investigation (OSINT)
 
-| Site                                                            | Contenu                                                        |
-| --------------------------------------------------------------- | -------------------------------------------------------------- |
-| [Bellingcat Toolkit](https://bellingcat.gitbook.io/toolkit)     | Boîte à outils complète d'OSINT par les pros du domaine        |
-| [StealthMole](https://www.stealthmole.com/)                     | Renseignement sur le dark web et fuites de données (payant)    |
-| [IntelTechniques](https://inteltechniques.com/tools/)           | Collection d'outils de recherche par catégorie                 |
+| Site                                                        | Contenu                                                     |
+| ----------------------------------------------------------- | ----------------------------------------------------------- |
+| [Bellingcat Toolkit](https://bellingcat.gitbook.io/toolkit) | Boîte à outils complète d'OSINT par les pros du domaine     |
+| [IntelTechniques](https://inteltechniques.com/tools/)       | Collection d'outils de recherche par catégorie              |
 
 Voir [[Security/OSINT/Website]] pour les outils de reconnaissance web et serveurs.

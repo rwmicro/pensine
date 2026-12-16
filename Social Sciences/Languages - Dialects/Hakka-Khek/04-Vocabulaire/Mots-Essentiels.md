@@ -7,7 +7,6 @@ date: "2026-09-03"
 prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/Phrases-Essentielles]]"]
 ---
 # Common Words and Basic Vocabulary
-
 ## Pronouns
 
 | English         | Hakka                                   |
@@ -45,6 +44,7 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | How many         | ki to [WK] / kit-to / to-sau                     |                           |
 | What time        | kit to tiam [WK] / jit to tiam                   |                           |
 | How much (price) | jit to lui [WK]                                  |                           |
+| This             | liak                                             |                           |
 
 ## Colors [WK]
 
@@ -56,7 +56,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Red     | fung   |
 | Green   | jhiang |
 | Blue    | lan    |
-
 ## Conjunctions and Connectors
 
 | English            | Hakka                         |
@@ -119,7 +118,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Each year       | caunyien                             |                     |
 
 ## Common Nouns
-
 ### Places
 
 | English       | Hakka             |
@@ -133,7 +131,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Forest        | san               |
 | School        | hok thong         |
 | Train station | chika             |
-
 ### Accommodation and Travel
 
 | English        | Hakka                |
@@ -147,7 +144,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Mini-kitchen   | mini-kitchen / se cu |
 | Guide / manual | phu hok              |
 | Tour / visit   | tur                  |
-
 ### Objects
 
 | English           | Hakka                |
@@ -172,7 +168,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Dress / robe      | khun                 |
 | Seat / place      | chobi                |
 | Price             | tolui                |
-
 ### Household Items
 
 | English          | Hakka          |
@@ -183,7 +178,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Bowl             | bon [WK]       |
 | Bed              | min chong      |
 | Refrigerator     | siat khui      |
-
 ### People and Relationships
 
 | English                 | Hakka        |
@@ -198,7 +192,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Manager                 | menejer      |
 | Waiter/waitress         | then siu     |
 | Operator                | operator     |
-
 ### Natural World
 
 | English       | Hakka      | Notes               |
@@ -209,7 +202,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Grass         | cho        |                     |
 | Sun           | ngiat thew |                     |
 | Month         | ngiat kong |                     |
-
 ### Abstract Concepts
 
 | English             | Hakka        |
@@ -223,7 +215,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Spirit              | shin         |
 | Profit              | chon         |
 | Loss                | sat          |
-
 ## Modern Loanwords
 
 | English              | Hakka         |
@@ -243,7 +234,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | phone call               | kosi          |
 | lost and found          | lost-and-found |
 | pair                    | sung          |
-
 ## Useful Expressions
 
 | English                    | Hakka                  |
@@ -257,7 +247,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | Sign/indication            | tanda                  |
 | Usually                    | biasa                  |
 | Wait a minute               | ten jit ha              |
-
 ## Unclassified Candidates
 
 | English | Hakka |
@@ -278,7 +267,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 | excuse me; sorry | cia mun |
 | to sign; put a signature | fa ho |
 | to phone (variant) | khau thien |
-
 ## Common Patterns
 
 ### Asking "Have you...?"

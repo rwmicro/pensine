@@ -7,11 +7,9 @@ date: "2026-05-17"
 prerequis: ["[[Applied Sciences/Computer Science/Software/Security/Networking/Network Security/WiFi/01 - Fondamentaux 802.11]]"]
 ---
 # Index WiFi
-
 Cartographie complète du domaine WiFi — fondamentaux, attaques offensives, outils, défense.
 
 ## Théorie
-
 - [[01 - Fondamentaux 802.11]] — Standards, trames, bandes, modes d'authentification, protocoles de sécurité
 - [[09 - WPA3 et Vulnérabilités Modernes]] — SAE, OWE, KRACK, Dragonblood, FragAttacks, Kr00k, bypass OCV, TWT sleep deprivation
 

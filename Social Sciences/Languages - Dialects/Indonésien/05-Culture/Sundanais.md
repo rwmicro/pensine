@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/05-Culture/Javanais]]"]
 niveau: "Îles et cultures"
 ---
-
 # Sundanais (Bahasa Sunda)
 
 > Le sundanais est la deuxième langue régionale la plus parlée en Indonésie avec environ 40 millions de locuteurs, principalement à Java Ouest (Bandung, Bogor, etc.).

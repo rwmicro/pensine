@@ -6,7 +6,6 @@ tags: [sciences-appliquées, architecture]
 date: "2024-11-01"
 prerequis: ["[[Applied Sciences/Ecology/Écologie Humaine]]"]
 ---
-
 # Architecture Vernaculaire
 
 L'**architecture vernaculaire** désigne les constructions bâties sans architecte professionnel, en utilisant les **matériaux disponibles localement** et en s'adaptant au **climat de la région**. Elle est façonnée par l'expérience collective plutôt que par des plans théoriques.

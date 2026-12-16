@@ -19,7 +19,8 @@ prerequis: ["[[Social Sciences/Litterature/Périodes/XXe Siècle - Modernisme]]"
 - Le Zéro et l'Infini — **Arthur Koestler**
 - Si c'est un homme — **Primo Levi**
 - La Route de la Kolyma — **Nicolas Werth**
-- Le Monde d'hier — **Stefan Zweig**
+- Le Monde d'hier - **Stefan Zweig**
+- Le garçon qui a perdu la guerre - **Julia Navarro**
 ## Romans existentiels / psychologiques / métaphysiques
 - Le Procès — **Franz Kafka**
 - La Colonie pénitentiaire — **Franz Kafka**

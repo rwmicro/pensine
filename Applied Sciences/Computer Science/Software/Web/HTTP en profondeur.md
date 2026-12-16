@@ -7,7 +7,6 @@ date: "2026-02-25"
 parcours: "Web : HTTP, API et front-end"
 parcours-description: "De HTTP aux API REST, puis Node.js/Express et React, avec les certificats TLS de bout en bout."
 ---
-
 # HTTP en profondeur
 
 HTTP (HyperText Transfer Protocol) est le protocole applicatif qui structure les échanges sur le Web. Texte brut à l'origine, il a évolué en 35 ans vers un protocole binaire multiplexé reposant sur UDP.

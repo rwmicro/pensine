@@ -51,7 +51,6 @@ A: Nyi eng ki tet kinyit lipai (Did you forget today is Sunday?)
 - **Mek** = do/make (what are you doing)
 - **Piong** = put
 - **Cun phin** = prepare yourself
-
 ## Key Vocabulary
 
 | English              | Hakka        |
@@ -84,7 +83,6 @@ A: Nyi eng ki tet kinyit lipai (Did you forget today is Sunday?)
 - **Am con** = Return in the evening
 - **Buk kha** = at home
 - **Khiang sit** = sounds good / the food is good
-
 ## Example Dialogues
 
 ### Dialogue 1: Location and Activity

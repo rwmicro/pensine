@@ -6,9 +6,7 @@ tags: [sciences-appliquées, écologie]
 date: "2026-02-22"
 prerequis: ["[[Applied Sciences/Ecology/Biodiversité/Hotspots et Biomes]]"]
 ---
-
 # Biodiversité et Extinction
-
 
 ### Mesure et Répartition de la Biodiversité
 

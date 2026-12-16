@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, devsecops, docker]
 date: "2026-02-25"
 prerequis: ["[[Docker]]"]
 ---
-
 # Sécurité Docker
 
 Un container Docker mal configuré peut compromettre l'hôte entier. La sécurité Docker s'articule autour de quatre axes : les images, la configuration runtime, les secrets, et le réseau.

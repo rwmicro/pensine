@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, devsecops, docker]
 date: "2025-05-04"
 prerequis: ["[[Docker]]"]
 ---
-
 # Docker — Fiche technique
 
 Docker est un logiciel de virtualisation par conteneur, cela veut dire qu’il virtualise chaque application et non pas un système d’exploitation.

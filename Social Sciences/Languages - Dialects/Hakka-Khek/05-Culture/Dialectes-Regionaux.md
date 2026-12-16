@@ -9,7 +9,6 @@ prerequis: ["[[Social Sciences/Languages - Dialects/Hakka-Khek/02-Communication/
 # Regional Dialects and Variations
 
 ## Overview of Hakka Dialects
-
 Hakka (客家話) is spoken across many regions with notable variations. This guide focuses on **Indonesian Hakka**, and specifically on the two documented West Kalimantan varieties: **Pontianak Hakka** and **Singkawang Hakka**, which are genuinely distinct dialects (not two names for the same thing, see below) and together are the primary material documented here.
 
 ## Major Hakka Dialect Groups

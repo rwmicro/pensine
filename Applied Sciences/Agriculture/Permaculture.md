@@ -6,7 +6,6 @@ tags: [sciences-appliquées, agriculture, écologie, design]
 date: "2026-05-25"
 prerequis: ["[[Applied Sciences/Ecology/Principes Fondamentaux]]"]
 ---
-
 # Permaculture
 
 ## Objectifs d'apprentissage

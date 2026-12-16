@@ -48,9 +48,9 @@ These varieties are related, but they should not automatically be treated as int
 ## Learning Pontianak Hakka Pronunciation
 When learning Pontianak Hakka, it is therefore useful to pay attention to three things simultaneously:
 
-1. **The consonants and vowels** — the basic sounds that make up each syllable.
-2. **The tone** — the pitch pattern that distinguishes one lexical meaning from another.
-3. **The local variety** — in this case, the Hakka spoken by the Pontianak community rather than another regional Hakka dialect.
+1. **The consonants and vowels** - the basic sounds that make up each syllable.
+2. **The tone** - the pitch pattern that distinguishes one lexical meaning from another.
+3. **The local variety** - in this case, the Hakka spoken by the Pontianak community rather than another regional Hakka dialect.
 
 A reliable romanization system should ideally indicate tones clearly, especially for learners who are not yet accustomed to identifying them by ear.
 

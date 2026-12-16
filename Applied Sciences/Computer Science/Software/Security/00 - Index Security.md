@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, sécurité, index, moc]
 date: "2026-05-29"
 prerequis: ["[[Applied Sciences/Computer Science/Software/Security/Methodologie/Pentest Methodology]]"]
 ---
-
 # Index — Security
 
 Carte du domaine sécurité du vault. Organisation par discipline, du concept à l'opérationnel.

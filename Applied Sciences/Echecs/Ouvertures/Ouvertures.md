@@ -6,7 +6,6 @@ tags: [sciences-appliquées, échecs]
 date: "2026-02-22"
 prerequis: ["[[Applied Sciences/Echecs/Règles et Bases]]"]
 ---
-
 # Ouvertures
 
 L'ouverture occupe la dizaine de premiers coups. Son but n'est pas de gagner, mais d'arriver au milieu de partie avec des pièces développées, un roi à l'abri et une part du centre. Les coups sont donnés en notation française : R roi, D dame, T tour, F fou, C cavalier.

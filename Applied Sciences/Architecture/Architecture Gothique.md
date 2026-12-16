@@ -9,7 +9,6 @@ yearEnd: 1520
 period: "Du chevet de Saint-Denis au gothique flamboyant"
 prerequis: ["[[Social Sciences/Arts/Théorie de l'Art]]"]
 ---
-
 # Architecture Gothique
 
 L'architecture gothique naît en Île-de-France vers 1140, quand l'abbé Suger fait reconstruire le chevet de l'abbatiale de Saint-Denis (consacré en 1144). En moins d'un siècle, elle fait passer les grandes églises de murs épais percés de petites fenêtres à des cages de pierre presque entièrement vitrées, dont les voûtes montent à plus de 40 mètres.

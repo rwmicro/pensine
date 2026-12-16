@@ -7,8 +7,7 @@ date: "2026-08-20"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/02-Communication/Phrases-Essentielles]]"]
 niveau: "Premiers pas"
 ---
-# Mots Essentiels — Indonésien
-
+# Mots Essentiels - Indonésien
 Les cinquante mots à connaître en premier, extraits des fiches thématiques (lieux, personnes, thèmes, vie quotidienne). Cette fiche sert de point d'entrée avant de creuser un thème en détail.
 
 > [!tip] Dans cette fiche
@@ -84,14 +83,12 @@ Les cinquante mots à connaître en premier, extraits des fiches thématiques (l
 | Très | ![Sangat](audio/id_male_91298d08b9fa.mp3) / ![Banget](audio/id_male_e50a3de8307e.mp3) |
 
 ## Pour aller plus loin
-
 - [[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Themes/Nombres|Nombres]] : nombres complets, classificateurs, argent
 - [[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Personnes/Famille|Famille]] : parenté élargie, belle-famille, mariage
 - [[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Verbes|Verbes]] : mouvement, actions quotidiennes, communication, commerce
 - [[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Adjectifs|Adjectifs]] : apparence, goût, personnalité, comparaison
 
 ## À retenir
-
 - Les nombres de 1 à 10 : *satu, dua, tiga, empat, lima, enam, tujuh, delapan, sembilan, sepuluh*.
 - *Kakak* (aîné) et *adik* (cadet) ne précisent pas le sexe.
 - Beaucoup de verbes ont une forme formelle et une forme familière : *ingin/mau*, *mempunyai/punya*.

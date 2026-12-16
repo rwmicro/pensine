@@ -66,15 +66,15 @@ A: Sit pau (Already eaten)
 
 ## Social Pleasantries
 
-| English                        | Hakka                  |
-|--------------------------------|------------------------|
-| Come sit for a moment          | aa cho ha loi          |
-| How is business?               | senli ho mo?           |
-| I'm happy for you              | ngai then nyi fon hi   |
-| Yes, I'm very happy            | He wa ngai an fon hi   |
-| Sorry / Excuse me              | tui eng chui           |
-| Welcome                        | chiang loi             |
-| Would you be my friend?        | Oi nyi co phen jiu     |
+| English                 | Hakka                |
+| ----------------------- | -------------------- |
+| Come sit for a moment   | aa cho ha loi        |
+| How is business?        | senli ho mo?         |
+| I'm happy for you       | ngai then nyi fon hi |
+| Yes, I'm very happy     | He wa ngai an fon hi |
+| Sorry / Excuse me       | tui eng chu          |
+| Welcome                 | chiang loi           |
+| Would you be my friend? | Oi nyi co phen jiu   |
 
 ## Key Words
 

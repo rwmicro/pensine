@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/02-Communication/Expressions]]"]
 niveau: "Parler comme on parle"
 ---
-
 # Argot et Slang Indonésien (Bahasa Gaul)
 
 > Le "bahasa gaul" est le langage familier/argotique utilisé principalement par les jeunes urbains indonésiens. Il évolue constamment avec les réseaux sociaux.
@@ -45,42 +44,45 @@ niveau: "Parler comme on parle"
 
 ### Acronymes Courants
 
-| Slang | Signification | Traduction |
-| :---: | :-----------: | :--------: |
-| **Baper** | Bawa perasaan | Être émotif / se vexer facilement |
-| **Mager** | Malas gerak | Flemme de bouger |
-| **Gabut** | Gaji buta | S'ennuyer / Rien à faire |
-| **Gaje** | Ga jelas | Pas clair / Bizarre |
-| **Kepo** | Du hokkien *kaypoh* (« fouineur ») ; l'acronyme anglais qu'on cite souvent est une blague | Curieux / Fouineur |
-| **Bucin** | Budak cinta | Esclave de l'amour |
-| **PHP** | Pemberi harapan palsu | Donner de faux espoirs |
-| **Alay** | *Anak layangan* (étymologie populaire) | Cringe / Excessif |
-| **Woles** | Slow (inversé) | Relax / Cool |
-| **Santuy** | Santai | Tranquille |
-| **Japri** | Jalur pribadi | Message privé (DM) |
-| **Sotoy** | Sok tahu | Je-sais-tout |
-| **Lebay** | Berlebihan | Exagéré |
-| **Jayus** | - | Blague pas drôle |
-| **Galau** | - | Mélancolique / Triste |
-| **Jomblo** | - | Célibataire |
-| **CLBK** | Cinta lama bersemi kembali | Retomber amoureux d'un ex |
-| **HBD** | Happy birthday | Joyeux anniversaire |
-| **OTW** | On the way | En route |
-| **BTW** | By the way | Au fait |
+|   Slang    |                                       Signification                                       |            Traduction             |
+| :--------: | :---------------------------------------------------------------------------------------: | :-------------------------------: |
+| **Baper**  |                                       Bawa perasaan                                       | Être émotif / se vexer facilement |
+| **Mager**  |                                        Malas gerak                                        |         Flemme de bouger          |
+| **Gabut**  |                                         Gaji buta                                         |     S'ennuyer / Rien à faire      |
+|  **Gaje**  |                                         Ga jelas                                          |        Pas clair / Bizarre        |
+|  **Kepo**  | Du hokkien *kaypoh* (« fouineur ») ; l'acronyme anglais qu'on cite souvent est une blague |        Curieux / Fouineur         |
+| **Bucin**  |                                        Budak cinta                                        |        Esclave de l'amour         |
+|  **PHP**   |                                   Pemberi harapan palsu                                   |      Donner de faux espoirs       |
+|  **Alay**  |                          *Anak layangan* (étymologie populaire)                           |         Cringe / Excessif         |
+| **Woles**  |                                      Slow (inversé)                                       |           Relax / Cool            |
+| **Santuy** |                                          Santai                                           |            Tranquille             |
+| **Japri**  |                                       Jalur pribadi                                       |        Message privé (DM)         |
+| **Sotoy**  |                                         Sok tahu                                          |           Je-sais-tout            |
+| **Lebay**  |                                        Berlebihan                                         |              Exagéré              |
+| **Jayus**  |                                             -                                             |         Blague pas drôle          |
+| **Galau**  |                                             -                                             |       Mélancolique / Triste       |
+| **Jomblo** |                                             -                                             |            Célibataire            |
+|  **CLBK**  |                                Cinta lama bersemi kembali                                 |     Retomber amoureux d'un ex     |
+|  **HBD**   |                                      Happy birthday                                       |        Joyeux anniversaire        |
+|  **OTW**   |                                        On the way                                         |             En route              |
+|  **BTW**   |                                        By the way                                         |              Au fait              |
+| **Salah**  |                                        yourr wrong                                        |          C'est pas vrai           |
+| **Benar**  |                                        Yourr right                                        |            T'as raison            |
 
 ### Négation et Affirmation
 
-| Slang | Standard | Signification |
-| :---: | :------: | :-----------: |
-| **Gak / Nggak / Ga** | Tidak | Non / Ne pas |
-| **Emang** | Memang | Vraiment / En effet |
-| **Iya sih** | Iya | Ouais |
-| **Kagak** | Tidak | Non (betawi) |
-| **Iye** | Iya | Oui (betawi) |
-| **Gapapa / GPP** | Tidak apa-apa | Pas de souci |
-| **Yaudah** | Ya sudah | Bon ben / D'accord |
-| **Beneran?** | Benarkah? | Vraiment ? |
-| **Yang bener?** | Yang benar? | Sérieux ? |
+|        Slang         |   Standard    |    Signification    |
+| :------------------: | :-----------: | :-----------------: |
+| **Gak / Nggak / Ga** |     Tidak     |    Non / Ne pas     |
+|      **Emang**       |    Memang     | Vraiment / En effet |
+|     **Iya sih**      |      Iya      |        Ouais        |
+|      **Kagak**       |     Tidak     |    Non (betawi)     |
+|       **Iye**        |      Iya      |    Oui (betawi)     |
+|   **Gapapa / GPP**   | Tidak apa-apa |    Pas de souci     |
+|      **Yaudah**      |   Ya sudah    | Bon ben / D'accord  |
+|     **Beneran?**     |   Benarkah?   |     Vraiment ?      |
+|   **Yang bener?**    |  Yang benar?  |      Sérieux ?      |
+
 
 ### Abréviations Textos
 

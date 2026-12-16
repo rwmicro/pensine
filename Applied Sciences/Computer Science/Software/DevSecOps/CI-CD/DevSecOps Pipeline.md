@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, devsecops]
 date: "2026-02-25"
 prerequis: ["[[GitLab-CI]]", "[[DevSecOps/Docker/Security]]", "[[DevSecOps/Kubernetes/Security]]"]
 ---
-
 # DevSecOps Pipeline (CI/CD Security)
 
 Le DevSecOps intègre la sécurité dans chaque étape du pipeline CI/CD plutôt que de l'appliquer uniquement à la fin. L'objectif est de détecter les vulnérabilités le plus tôt possible ("shift left") quand leur correction est moins coûteuse.

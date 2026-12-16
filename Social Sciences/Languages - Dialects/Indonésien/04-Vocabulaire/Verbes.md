@@ -7,7 +7,6 @@ date: "2026-02-04"
 prerequis: ["[[Social Sciences/Languages - Dialects/Indonésien/04-Vocabulaire/Themes/Temps]]"]
 niveau: "Questions et temps"
 ---
-
 # Verbes (Kata Kerja)
 
 > En indonésien, les verbes ne se conjuguent pas. Le temps est indiqué par des marqueurs temporels (sudah, akan, sedang, etc.)

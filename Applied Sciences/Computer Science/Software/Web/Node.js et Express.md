@@ -6,7 +6,6 @@ tags: [sciences-appliquées, informatique, web, nodejs, express, backend, javasc
 date: "2026-04-07"
 prerequis: ["[[REST et API Design]]"]
 ---
-
 # Node.js et Express
 
 ## Node.js
