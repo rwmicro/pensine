@@ -64,6 +64,7 @@ LANGUAGES = {
     "fr":    {"male": "ohItIVrXTBI80RrUECOD", "female": "FvmvwvObRqIHojkEGh5N"},  # (aucune note française dans le vault)
     "es":    {"male": "Nh2zY9kknu6z4pZy6FhD", "female": "KHCvMklQZZo0O30ERnVn"},  # Espagnol -> FALLBACK
     "id":    {"male": "RWiGLY9uXI70QL540WNd", "female": "iWydkXKoiVtvdn4vLKp9"},  # Indonésien -> FALLBACK
+    "it":    {"male": "7cOBG34AiHrAzs842Rdi", "female": "BAdH0bMfq6VleQGLXj38"},  # Italien -> FALLBACK (voix multilingue, à remplacer si voix dédiées)
     "ar-lb": {"male": "x2bzUhGNyEnNbV8lRrVX", "female": "a1KZUXKFVFDOb33I1uqr"},  # Libanais -> FALLBACK (::ar-lb)
     "en": {"male": "7cOBG34AiHrAzs842Rdi", "female": "BAdH0bMfq6VleQGLXj38"},  # Anglais
     "de": {"male": "muSxG4dqYjBCkbpXqbEl", "female": "uvysWDLbKpA4XvpD3GI6"},  # Allemand

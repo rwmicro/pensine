@@ -30,6 +30,7 @@ CONFIG = {
     "Azéri":          ("az",    ["azéri", "azeri", "azerbaïdjanais"], "latin"),
     "Espagnol":       ("es",    ["espagnol"],                          "latin"),
     "Indonésien":     ("id",    ["indonésien", "indonesien"],          "latin"),
+    "Italien":        ("it",    ["italien", "italiano"],               "latin"),
     "Malais":         ("ms",    ["malais"],                            "latin"),
     "Roumain":        ("ro",    ["roumain"],                           "latin"),
     "Sambas":         ("ms",    ["sambas"],                            "latin"),
@@ -71,7 +72,12 @@ def highlight_latin(cell: str, lang: str) -> str:
     if not clean or not HAS_LETTER.search(clean):
         return cell
     parts = [p.strip() for p in re.split(r"\s*/\s*", clean)]
-    out = [f"=={p}::{lang}==" if p and HAS_LETTER.search(p) else p for p in parts]
+    out = []
+    for p in parts:
+        # Les cellules du vault entourent souvent le mot de backticks : on les
+        # retire pour que le texte lu par le TTS soit le mot nu.
+        p = p.strip("`").strip()
+        out.append(f"=={p}::{lang}==" if p and HAS_LETTER.search(p) else p)
     return " / ".join(out)
 
 
@@ -126,7 +132,11 @@ def main():
     changed_files = 0
     for md in sorted(root.rglob("*.md")):
         parts = md.relative_to(root).parts
-        lang_folder = parts[0] if len(parts) > 1 else None
+        if root.name in CONFIG:
+            # Le dossier passé pointe directement sur une langue.
+            lang_folder = root.name
+        else:
+            lang_folder = parts[0] if len(parts) > 1 else None
         cfg = CONFIG.get(lang_folder)
         if cfg is None:
             continue
