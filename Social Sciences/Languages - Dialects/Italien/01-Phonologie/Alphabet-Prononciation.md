@@ -62,11 +62,11 @@ L'alphabet traditionnel compte **21 lettres**. Les lettres **J, K, W, X, Y** n'a
 
 | Lettre | Nom italien | Prononciation | Exemple |
 |---|---|---|---|
-| J j | ==i lunga::it== | /j/ ou /ʒ/ | **j**eans, **J**olanda |
-| K k | ==cappa::it== | /k/ | **k**oala, **k**ilometro |
-| W w | ==doppia vu::it== | /v/ ou /w/ | **w**eb, **W**alter |
-| X x | ==ics::it== | /ks/ | ta**x**i, **x**ilofono |
-| Y y | ==ipsilon::it== | /i/ ou /j/ | **y**ogurt, **Y**uri |
+| J j | ![i lunga](audio/it_male_0ef5c0602c91.mp3) | /j/ ou /ʒ/ | **j**eans, **J**olanda |
+| K k | ![cappa](audio/it_male_890626cc0e61.mp3) | /k/ | **k**oala, **k**ilometro |
+| W w | ![doppia vu](audio/it_male_d1bf9e474f52.mp3) | /v/ ou /w/ | **w**eb, **W**alter |
+| X x | ![ics](audio/it_male_775df7fd6d56.mp3) | /ks/ | ta**x**i, **x**ilofono |
+| Y y | ![ipsilon](audio/it_male_3877da396848.mp3) | /i/ ou /j/ | **y**ogurt, **Y**uri |
 
 ## Voyelles
 

@@ -26,13 +26,13 @@ niveau: "A1-B2"
 
 | Italien | Français |
 |---|---|
-| ==io::it== | je |
-| ==tu::it== | tu |
-| ==lui::it== / ==lei::it== | il / elle (souvent `egli` / `ella` à l'écrit soutenu) |
-| ==Lei::it== | vous (politesse, 3ᵉ pers. sing.) |
-| ==noi::it== | nous |
-| ==voi::it== | vous (pluriel ou familier singulier en certaines régions) |
-| ==loro::it== | ils / elles |
+| ![io](audio/it_male_87aad30a6552.mp3) | je |
+| ![tu](audio/it_male_1e3cbcadd91e.mp3) | tu |
+| ![lui](audio/it_male_ffb0c73b675c.mp3) / ![lei](audio/it_male_c8aa58b3f394.mp3) | il / elle (souvent `egli` / `ella` à l'écrit soutenu) |
+| ![Lei](audio/it_male_85e2fa9e6230.mp3) | vous (politesse, 3ᵉ pers. sing.) |
+| ![noi](audio/it_male_6b2ad2cc5143.mp3) | nous |
+| ![voi](audio/it_male_019518deafe9.mp3) | vous (pluriel ou familier singulier en certaines régions) |
+| ![loro](audio/it_male_380b20f2f17e.mp3) | ils / elles |
 
 Le pronom sujet est **souvent omis**, car la terminaison verbale indique la personne : `Parlo italiano` = « Je parle italien ». On le garde pour insister ou contraster : `Io parlo italiano, lui parla francese.`
 
@@ -187,11 +187,11 @@ En italien, une question fermée se forme souvent par la **seule intonation**, s
 
 | Italien | Sens | Exemple |
 |---|---|---|
-| ==mai::it== | jamais | `Non fumo mai.` |
-| ==niente::it== / ==nulla::it== | rien | `Non vedo niente.` |
-| ==nessuno::it== | personne / aucun | `Non conosco nessuno.` |
-| ==neanche::it== / ==nemmeno::it== | non plus / même pas | `Non vengo neanche io.` |
-| ==più::it== | plus (négation) | `Non abito più qui.` |
+| ![mai](audio/it_male_116252a26a16.mp3) | jamais | `Non fumo mai.` |
+| ![niente](audio/it_male_d59331e7d9f5.mp3) / ![nulla](audio/it_male_e21e52add8f3.mp3) | rien | `Non vedo niente.` |
+| ![nessuno](audio/it_male_bb38aa404985.mp3) | personne / aucun | `Non conosco nessuno.` |
+| ![neanche](audio/it_male_4e21c140e44a.mp3) / ![nemmeno](audio/it_male_2678c02b7425.mp3) | non plus / même pas | `Non vengo neanche io.` |
+| ![più](audio/it_male_435135c13fae.mp3) | plus (négation) | `Non abito più qui.` |
 
 Sans verbe, `nessuno` est sujet : `Nessuno è venuto.` — Personne n'est venu.
 

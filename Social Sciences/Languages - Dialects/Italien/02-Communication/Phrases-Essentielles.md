@@ -15,49 +15,49 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 
 | Italien | Sens | Note |
 |---|---|---|
-| ==Sì.::it== / ==No.::it== | Oui. / Non. | — |
-| ==Certo.::it== | Bien sûr. | Courant |
-| ==Va bene.::it== | D'accord / Ça va. | Très fréquent |
-| ==D'accordo.::it== | D'accord. | Neutre |
-| ==Volentieri.::it== | Volontiers. | Pour accepter |
-| ==Purtroppo no.::it== | Malheureusement non. | — |
-| ==Forse.::it== | Peut-être. | — |
-| ==Magari!::it== | Si seulement ! / Avec plaisir ! | Selon le contexte |
-| ==Ecco.::it== | Voici / Voilà. | — |
-| ==Allora...::it== | Alors... | Marqueur de discours |
-| ==Non lo so.::it== | Je ne sais pas. | — |
-| ==Non c'è problema.::it== | Pas de problème. | — |
-| ==Nessun problema.::it== | Aucun problème. | — |
+| ![Sì.](audio/it_male_7906cf6e7424.mp3) / ![No.](audio/it_male_490dd706a73a.mp3) | Oui. / Non. | — |
+| ![Certo.](audio/it_male_d572c789458a.mp3) | Bien sûr. | Courant |
+| ![Va bene.](audio/it_male_06f36f42ba9b.mp3) | D'accord / Ça va. | Très fréquent |
+| ![D'accordo.](audio/it_male_e54bc07b2cd4.mp3) | D'accord. | Neutre |
+| ![Volentieri.](audio/it_male_bfb5f4927f7d.mp3) | Volontiers. | Pour accepter |
+| ![Purtroppo no.](audio/it_male_38dda0d4be33.mp3) | Malheureusement non. | — |
+| ![Forse.](audio/it_male_4e6596fbade4.mp3) | Peut-être. | — |
+| ![Magari!](audio/it_male_e7778b8afc56.mp3) | Si seulement ! / Avec plaisir ! | Selon le contexte |
+| ![Ecco.](audio/it_male_6852e87ad856.mp3) | Voici / Voilà. | — |
+| ![Allora...](audio/it_male_3ad243254904.mp3) | Alors... | Marqueur de discours |
+| ![Non lo so.](audio/it_male_c36dc500b09b.mp3) | Je ne sais pas. | — |
+| ![Non c'è problema.](audio/it_male_bbbb25b097f9.mp3) | Pas de problème. | — |
+| ![Nessun problema.](audio/it_male_230ef1de2716.mp3) | Aucun problème. | — |
 
 ## Se faire comprendre et comprendre
 
 | Italien | Sens |
 |---|---|
-| ==Scusi, non ho capito.::it== | Excusez-moi, je n'ai pas compris. |
-| ==Può ripetere, per favore?::it== | Pouvez-vous répéter, s'il vous plaît ? |
-| ==Può parlare più lentamente, per favore?::it== | Pouvez-vous parler plus lentement, s'il vous plaît ? |
-| ==Come si dice ... in italiano?::it== | Comment dit-on ... en italien ? |
-| ==Come si scrive?::it== | Comment cela s'écrit-il ? |
-| ==Che cosa significa ...?::it== | Que signifie ... ? |
-| ==Parla francese?::it== / ==Parla inglese?::it== | Parlez-vous français ? / anglais ? |
-| ==Ho capito.::it== | J'ai compris. |
-| ==Non parlo ancora bene italiano.::it== | Je ne parle pas encore bien italien. |
-| ==Parlo solo un po' di italiano.::it== | Je ne parle qu'un peu italien. |
+| ![Scusi, non ho capito.](audio/it_male_9445641c1810.mp3) | Excusez-moi, je n'ai pas compris. |
+| ![Può ripetere, per favore?](audio/it_male_3f51f9cf4249.mp3) | Pouvez-vous répéter, s'il vous plaît ? |
+| ![Può parlare più lentamente, per favore?](audio/it_male_1d48edc7ec35.mp3) | Pouvez-vous parler plus lentement, s'il vous plaît ? |
+| ![Come si dice ... in italiano?](audio/it_male_960cdeccd235.mp3) | Comment dit-on ... en italien ? |
+| ![Come si scrive?](audio/it_male_ecdef6d551ac.mp3) | Comment cela s'écrit-il ? |
+| ![Che cosa significa ...?](audio/it_male_60dbe89aacd7.mp3) | Que signifie ... ? |
+| ![Parla francese?](audio/it_male_7558cd9549ca.mp3) / ![Parla inglese?](audio/it_male_906778f726c7.mp3) | Parlez-vous français ? / anglais ? |
+| ![Ho capito.](audio/it_male_6d3d94968f86.mp3) | J'ai compris. |
+| ![Non parlo ancora bene italiano.](audio/it_male_9bbb0cd776f1.mp3) | Je ne parle pas encore bien italien. |
+| ![Parlo solo un po' di italiano.](audio/it_male_faeb5f001c8b.mp3) | Je ne parle qu'un peu italien. |
 
 ## Demandes polies
 
 | Italien | Sens |
 |---|---|
-| ==Vorrei ..., per favore.::it== | Je voudrais ..., s'il vous plaît. |
-| ==Potrei avere ...?::it== | Pourrais-je avoir ... ? |
-| ==Mi può aiutare?::it== | Pouvez-vous m'aider ? |
-| ==Mi scusi ...::it== | Excusez-moi ... |
-| ==Per favore.::it== / ==Per piacere.::it== | S'il vous plaît. |
-| ==Le dispiace se ...?::it== | Cela vous ennuie-t-il si ... ? |
-| ==Posso ...?::it== | Puis-je ... ? |
-| ==È possibile ...?::it== | Est-il possible de ... ? |
-| ==Sarebbe possibile ...?::it== | Serait-il possible de ... ? |
-| ==Grazie mille.::it== | Merci mille fois. |
+| ![Vorrei ..., per favore.](audio/it_male_60ffb83f8d0a.mp3) | Je voudrais ..., s'il vous plaît. |
+| ![Potrei avere ...?](audio/it_male_f425301d27ab.mp3) | Pourrais-je avoir ... ? |
+| ![Mi può aiutare?](audio/it_male_4bd2f00d609c.mp3) | Pouvez-vous m'aider ? |
+| ![Mi scusi ...](audio/it_male_63df12d6f398.mp3) | Excusez-moi ... |
+| ![Per favore.](audio/it_male_eed6931ee62d.mp3) / ![Per piacere.](audio/it_male_3220779411ee.mp3) | S'il vous plaît. |
+| ![Le dispiace se ...?](audio/it_male_1d1dfd6d462c.mp3) | Cela vous ennuie-t-il si ... ? |
+| ![Posso ...?](audio/it_male_2be36aac091c.mp3) | Puis-je ... ? |
+| ![È possibile ...?](audio/it_male_4a841133cc17.mp3) | Est-il possible de ... ? |
+| ![Sarebbe possibile ...?](audio/it_male_92228093190f.mp3) | Serait-il possible de ... ? |
+| ![Grazie mille.](audio/it_male_854db916ad97.mp3) | Merci mille fois. |
 
 > **Attention :** `Voglio` (« je veux ») est direct, voire brutal. Dans une demande, utilisez **`Vorrei`** (« je voudrais »), `Potrei avere...?` ou `Mi piacerebbe...`.
 
@@ -65,65 +65,65 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 
 | Italien | Sens |
 |---|---|
-| ==Dov'è ...?::it== | Où est ... ? |
-| ==Dov'è il bagno?::it== | Où sont les toilettes ? |
-| ==Dov'è la stazione?::it== | Où est la gare ? |
-| ==Dov'è la fermata dell'autobus?::it== | Où est l'arrêt de bus ? |
-| ==Come si arriva a ...?::it== | Comment arrive-t-on à ... ? |
-| ==È lontano?::it== | C'est loin ? |
-| ==Posso andare a piedi?::it== | Puis-je y aller à pied ? |
-| ==A destra.::it== / ==A sinistra.::it== | À droite. / À gauche. |
-| ==Sempre dritto.::it== | Tout droit. |
-| ==Al semaforo.::it== | Au feu. |
-| ==Quanto ci vuole?::it== | Combien de temps faut-il ? |
-| ==Che ore sono?::it== | Quelle heure est-il ? |
+| ![Dov'è ...?](audio/it_male_541ce6eaaa17.mp3) | Où est ... ? |
+| ![Dov'è il bagno?](audio/it_male_dba3de433f3c.mp3) | Où sont les toilettes ? |
+| ![Dov'è la stazione?](audio/it_male_563b5bf55e3c.mp3) | Où est la gare ? |
+| ![Dov'è la fermata dell'autobus?](audio/it_male_a708f60b0252.mp3) | Où est l'arrêt de bus ? |
+| ![Come si arriva a ...?](audio/it_male_6ee19c816620.mp3) | Comment arrive-t-on à ... ? |
+| ![È lontano?](audio/it_male_37d810cd2022.mp3) | C'est loin ? |
+| ![Posso andare a piedi?](audio/it_male_244924ba630f.mp3) | Puis-je y aller à pied ? |
+| ![A destra.](audio/it_male_86e0ddec035a.mp3) / ![A sinistra.](audio/it_male_b5cd57cfc8cb.mp3) | À droite. / À gauche. |
+| ![Sempre dritto.](audio/it_male_e8107b11e580.mp3) | Tout droit. |
+| ![Al semaforo.](audio/it_male_66f6e8189d53.mp3) | Au feu. |
+| ![Quanto ci vuole?](audio/it_male_3e2ea93da2a1.mp3) | Combien de temps faut-il ? |
+| ![Che ore sono?](audio/it_male_8be8ffaed8ff.mp3) | Quelle heure est-il ? |
 
 ### Train, bus, avion
 
 | Italien | Sens |
 |---|---|
-| ==Un biglietto per Firenze, per favore.::it== | Un billet pour Florence, s'il vous plaît. |
-| ==Solo andata.::it== / ==Andata e ritorno.::it== | Aller simple. / Aller-retour. |
-| ==A che ora parte il treno?::it== | À quelle heure part le train ? |
-| ==A che ora arriva?::it== | À quelle heure arrive-t-il ? |
-| ==Da quale binario parte?::it== | De quel quai part-il ? |
-| ==Il treno è in ritardo.::it== | Le train est en retard. |
-| ==Devo cambiare a Bologna?::it== | Dois-je changer à Bologne ? |
-| ==Quanto dura il viaggio?::it== | Combien de temps dure le voyage ? |
-| ==Dov'è l'uscita?::it== | Où est la sortie ? |
-| ==Ho perso la valigia.::it== | J'ai perdu ma valise. |
+| ![Un biglietto per Firenze, per favore.](audio/it_male_39edf4520aaf.mp3) | Un billet pour Florence, s'il vous plaît. |
+| ![Solo andata.](audio/it_male_4698daa0f8d7.mp3) / ![Andata e ritorno.](audio/it_male_5c43d2c46438.mp3) | Aller simple. / Aller-retour. |
+| ![A che ora parte il treno?](audio/it_male_74c8966f2e5f.mp3) | À quelle heure part le train ? |
+| ![A che ora arriva?](audio/it_male_0da1d0851c5c.mp3) | À quelle heure arrive-t-il ? |
+| ![Da quale binario parte?](audio/it_male_2b6dd7f1b4f6.mp3) | De quel quai part-il ? |
+| ![Il treno è in ritardo.](audio/it_male_23939ee6d804.mp3) | Le train est en retard. |
+| ![Devo cambiare a Bologna?](audio/it_male_6bb66efc50b3.mp3) | Dois-je changer à Bologne ? |
+| ![Quanto dura il viaggio?](audio/it_male_dee8ceed1ddb.mp3) | Combien de temps dure le voyage ? |
+| ![Dov'è l'uscita?](audio/it_male_9fecbf1feb3f.mp3) | Où est la sortie ? |
+| ![Ho perso la valigia.](audio/it_male_6c46423816d3.mp3) | J'ai perdu ma valise. |
 
 ## À l'hôtel
 
 | Italien | Sens |
 |---|---|
-| ==Ho una prenotazione a nome Rossi.::it== | J'ai une réservation au nom de Rossi. |
-| ==Vorrei una camera singola::it== / ==doppia.::it== | Je voudrais une chambre simple / double. |
-| ==Per tre notti, per favore.::it== | Pour trois nuits, s'il vous plaît. |
-| ==Quanto costa a notte?::it== | Combien ça coûte par nuit ? |
-| ==La colazione è inclusa?::it== | Le petit-déjeuner est-il inclus ? |
-| ==A che ora è il check-out?::it== | À quelle heure est le départ ? |
-| ==Posso lasciare i bagagli?::it== | Puis-je laisser les bagages ? |
-| ==L'aria condizionata non funziona.::it== | La climatisation ne fonctionne pas. |
-| ==C'è il Wi-Fi?::it== | Y a-t-il le Wi-Fi ? |
-| ==Potrei avere un'altra coperta?::it== | Pourrais-je avoir une autre couverture ? |
+| ![Ho una prenotazione a nome Rossi.](audio/it_male_44ff1ee204b9.mp3) | J'ai une réservation au nom de Rossi. |
+| ![Vorrei una camera singola](audio/it_male_d6655f6c6d83.mp3) / ![doppia.](audio/it_male_763149718a9b.mp3) | Je voudrais une chambre simple / double. |
+| ![Per tre notti, per favore.](audio/it_male_ec8f44d67e24.mp3) | Pour trois nuits, s'il vous plaît. |
+| ![Quanto costa a notte?](audio/it_male_5ec46e9ba8a8.mp3) | Combien ça coûte par nuit ? |
+| ![La colazione è inclusa?](audio/it_male_001fe07f5aa6.mp3) | Le petit-déjeuner est-il inclus ? |
+| ![A che ora è il check-out?](audio/it_male_10928f5c4f2f.mp3) | À quelle heure est le départ ? |
+| ![Posso lasciare i bagagli?](audio/it_male_cd5968297691.mp3) | Puis-je laisser les bagages ? |
+| ![L'aria condizionata non funziona.](audio/it_male_af8f4f437abf.mp3) | La climatisation ne fonctionne pas. |
+| ![C'è il Wi-Fi?](audio/it_male_47d2d2a83d90.mp3) | Y a-t-il le Wi-Fi ? |
+| ![Potrei avere un'altra coperta?](audio/it_male_29fa73476bc4.mp3) | Pourrais-je avoir une autre couverture ? |
 
 ## Au restaurant et au café
 
 | Italien | Sens |
 |---|---|
-| ==Un tavolo per due, per favore.::it== | Une table pour deux, s'il vous plaît. |
-| ==Il menù, per favore.::it== | Le menu, s'il vous plaît. |
-| ==Che cosa mi consiglia?::it== | Que me conseillez-vous ? |
-| ==Vorrei un caffè.::it== | Je voudrais un café. |
-| ==Un cappuccino e un cornetto.::it== | Un cappuccino et un croissant. |
-| ==Sono vegetariano::it== / ==a.::it== | Je suis végétarien(ne). |
-| ==Sono allergico::it== / ==a alle noci.::it== | Je suis allergique aux noix. |
-| ==Senza glutine, per favore.::it== | Sans gluten, s'il vous plaît. |
-| ==Un po' d'acqua naturale::it== / ==frizzante.::it== | Un peu d'eau plate / gazeuse. |
-| ==Il conto, per favore.::it== | L'addition, s'il vous plaît. |
-| ==Posso pagare con la carta?::it== | Puis-je payer par carte ? |
-| ==Era tutto ottimo, grazie.::it== | Tout était excellent, merci. |
+| ![Un tavolo per due, per favore.](audio/it_male_3dcf29334dc8.mp3) | Une table pour deux, s'il vous plaît. |
+| ![Il menù, per favore.](audio/it_male_95518ae5c503.mp3) | Le menu, s'il vous plaît. |
+| ![Che cosa mi consiglia?](audio/it_male_4f618c247deb.mp3) | Que me conseillez-vous ? |
+| ![Vorrei un caffè.](audio/it_male_6928231862b3.mp3) | Je voudrais un café. |
+| ![Un cappuccino e un cornetto.](audio/it_male_a546a2d0e1a4.mp3) | Un cappuccino et un croissant. |
+| ![Sono vegetariano](audio/it_male_1c5cbff6b779.mp3) / ![a.](audio/it_male_5b9b63fa5e4a.mp3) | Je suis végétarien(ne). |
+| ![Sono allergico](audio/it_male_83309fd9dc9b.mp3) / ![a alle noci.](audio/it_male_27fe3632d94c.mp3) | Je suis allergique aux noix. |
+| ![Senza glutine, per favore.](audio/it_male_0561369b30b2.mp3) | Sans gluten, s'il vous plaît. |
+| ![Un po' d'acqua naturale](audio/it_male_774b8acc2dd5.mp3) / ![frizzante.](audio/it_male_c6f67e66a8a2.mp3) | Un peu d'eau plate / gazeuse. |
+| ![Il conto, per favore.](audio/it_male_b2aab2beeb32.mp3) | L'addition, s'il vous plaît. |
+| ![Posso pagare con la carta?](audio/it_male_5149ee1fb494.mp3) | Puis-je payer par carte ? |
+| ![Era tutto ottimo, grazie.](audio/it_male_d7902a33fd83.mp3) | Tout était excellent, merci. |
 
 > **À table :** `Buon appetito!` se dit avant de commencer à manger. `Salute!` s'utilise pour trinquer. En Italie, le cappuccino se boit surtout le matin ; l'après-midi ou après le repas, on prend plutôt un `espresso`.
 
@@ -131,45 +131,45 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 
 | Italien | Sens |
 |---|---|
-| ==Quanto costa?::it== | Combien ça coûte ? |
-| ==È troppo caro.::it== | C'est trop cher. |
-| ==Avete una taglia più grande::it== / ==più piccola?::it== | Avez-vous une taille plus grande / plus petite ? |
-| ==Posso provarlo?::it== / ==Posso provarla?::it== | Puis-je l'essayer ? (m. / f.) |
-| ==C'è uno sconto?::it== | Y a-t-il une réduction ? |
-| ==Prendo questo.::it== | Je prends celui-ci. |
-| ==Pago in contanti::it== / ==con la carta.::it== | Je paie en espèces / par carte. |
-| ==Mi può fare lo scontrino?::it== | Pouvez-vous me faire le ticket ? |
-| ==A che ora chiudete?::it== | À quelle heure fermez-vous ? |
+| ![Quanto costa?](audio/it_male_28eccef9b197.mp3) | Combien ça coûte ? |
+| ![È troppo caro.](audio/it_male_d785fadb6872.mp3) | C'est trop cher. |
+| ![Avete una taglia più grande](audio/it_male_88d1831fc521.mp3) / ![più piccola?](audio/it_male_a8fbb03c34a1.mp3) | Avez-vous une taille plus grande / plus petite ? |
+| ![Posso provarlo?](audio/it_male_a4b2b0e8b9db.mp3) / ![Posso provarla?](audio/it_male_0f2c7e8fa1f9.mp3) | Puis-je l'essayer ? (m. / f.) |
+| ![C'è uno sconto?](audio/it_male_8c8b79dd3e0a.mp3) | Y a-t-il une réduction ? |
+| ![Prendo questo.](audio/it_male_4164661f2fc6.mp3) | Je prends celui-ci. |
+| ![Pago in contanti](audio/it_male_61ef4ed42848.mp3) / ![con la carta.](audio/it_male_d91e5c3f242a.mp3) | Je paie en espèces / par carte. |
+| ![Mi può fare lo scontrino?](audio/it_male_0c343f426e8b.mp3) | Pouvez-vous me faire le ticket ? |
+| ![A che ora chiudete?](audio/it_male_d680ea860a90.mp3) | À quelle heure fermez-vous ? |
 
 ## Santé et urgences
 
 | Italien | Sens |
 |---|---|
-| ==Non mi sento bene.::it== | Je ne me sens pas bien. |
-| ==Ho mal di testa.::it== | J'ai mal à la tête. |
-| ==Ho mal di gola.::it== | J'ai mal à la gorge. |
-| ==Ho mal di stomaco.::it== | J'ai mal au ventre. |
-| ==Ho la febbre.::it== | J'ai de la fièvre. |
-| ==Ho bisogno di un medico.::it== | J'ai besoin d'un médecin. |
-| ==Dov'è la farmacia più vicina?::it== | Où est la pharmacie la plus proche ? |
-| ==Chiamate un'ambulanza!::it== | Appelez une ambulance ! |
-| ==Aiuto!::it== | Au secours ! |
-| ==Ho perso il passaporto.::it== | J'ai perdu mon passeport. |
-| ==Devo fare una denuncia.::it== | Je dois porter plainte. |
-| ==Dov'è la questura?::it== | Où est le commissariat ? |
+| ![Non mi sento bene.](audio/it_male_68369f38f814.mp3) | Je ne me sens pas bien. |
+| ![Ho mal di testa.](audio/it_male_cecba108666f.mp3) | J'ai mal à la tête. |
+| ![Ho mal di gola.](audio/it_male_7f0d4c369105.mp3) | J'ai mal à la gorge. |
+| ![Ho mal di stomaco.](audio/it_male_85de37e9d12e.mp3) | J'ai mal au ventre. |
+| ![Ho la febbre.](audio/it_male_0f8bd5358740.mp3) | J'ai de la fièvre. |
+| ![Ho bisogno di un medico.](audio/it_male_4c0dcf7993f7.mp3) | J'ai besoin d'un médecin. |
+| ![Dov'è la farmacia più vicina?](audio/it_male_80d86b888d69.mp3) | Où est la pharmacie la plus proche ? |
+| ![Chiamate un'ambulanza!](audio/it_male_11c43b8a581a.mp3) | Appelez une ambulance ! |
+| ![Aiuto!](audio/it_male_f21476a0524b.mp3) | Au secours ! |
+| ![Ho perso il passaporto.](audio/it_male_78d3d0e4913d.mp3) | J'ai perdu mon passeport. |
+| ![Devo fare una denuncia.](audio/it_male_8f2efd3c4dd8.mp3) | Je dois porter plainte. |
+| ![Dov'è la questura?](audio/it_male_a6d65342f489.mp3) | Où est le commissariat ? |
 
 ## Petites demandes utiles
 
 | Italien | Sens |
 |---|---|
-| ==Mi può fare una foto?::it== | Pouvez-vous me prendre en photo ? |
-| ==Posso avere un bicchiere d'acqua?::it== | Puis-je avoir un verre d'eau ? |
-| ==Mi presta una penna?::it== | Pouvez-vous me prêter un stylo ? |
-| ==Dov'è il supermercato?::it== | Où est le supermarché ? |
-| ==Posso entrare?::it== | Puis-je entrer ? |
-| ==Permesso?::it== | Puis-je passer ? |
-| ==Grazie, molto gentile.::it== | Merci, très gentil. |
-| ==Non c'è di che.::it== | Il n'y a pas de quoi. |
+| ![Mi può fare una foto?](audio/it_male_77b06db10b2b.mp3) | Pouvez-vous me prendre en photo ? |
+| ![Posso avere un bicchiere d'acqua?](audio/it_male_a43a0bc8a7d5.mp3) | Puis-je avoir un verre d'eau ? |
+| ![Mi presta una penna?](audio/it_male_d3f2caee8279.mp3) | Pouvez-vous me prêter un stylo ? |
+| ![Dov'è il supermercato?](audio/it_male_99080ac92d77.mp3) | Où est le supermarché ? |
+| ![Posso entrare?](audio/it_male_89f87ea0f444.mp3) | Puis-je entrer ? |
+| ![Permesso?](audio/it_male_f410d70c7d49.mp3) | Puis-je passer ? |
+| ![Grazie, molto gentile.](audio/it_male_920b12c07546.mp3) | Merci, très gentil. |
+| ![Non c'è di che.](audio/it_male_0ac7620194d1.mp3) | Il n'y a pas de quoi. |
 
 ## Erreurs fréquentes des francophones
 

@@ -206,12 +206,12 @@ Dimanche, nous sommes allés à Vérone. Nous sommes partis tôt et avons visit�
 
 | Italien | Sens |
 |---|---|
-| ==Secondo me...::it== | Selon moi... |
-| ==A mio parere...::it== | À mon avis... |
-| ==Penso che...::it== | Je pense que... |
-| ==Credo che...::it== | Je crois que... |
-| ==Sono convinto::it== / ==a che...::it== | Je suis convaincu(e) que... |
-| ==Per quanto mi riguarda...::it== | En ce qui me concerne... |
+| ![Secondo me...](audio/it_male_60f89fe12ef3.mp3) | Selon moi... |
+| ![A mio parere...](audio/it_male_08283350e66a.mp3) | À mon avis... |
+| ![Penso che...](audio/it_male_898256aa3ec4.mp3) | Je pense que... |
+| ![Credo che...](audio/it_male_ae9d59cfbbe3.mp3) | Je crois que... |
+| ![Sono convinto](audio/it_male_2210e7590fb2.mp3) / ![a che...](audio/it_male_1312790dc362.mp3) | Je suis convaincu(e) que... |
+| ![Per quanto mi riguarda...](audio/it_male_96343c7739a0.mp3) | En ce qui me concerne... |
 
 > Les verbes d'opinion comme `penso che`, `credo che`, `sono convinto che` entraînent généralement le **subjonctif** : `Penso che sia utile.` — Je pense que c'est utile.
 
@@ -219,24 +219,24 @@ Dimanche, nous sommes allés à Vérone. Nous sommes partis tôt et avons visit�
 
 | Italien | Sens |
 |---|---|
-| ==Sono d'accordo.::it== | Je suis d'accord. |
-| ==Sono d'accordo con te::it== / ==con Lei.::it== | Je suis d'accord avec toi / vous. |
-| ==Non sono del tutto d'accordo.::it== | Je ne suis pas tout à fait d'accord. |
-| ==Hai ragione, ma...::it== | Tu as raison, mais... |
-| ==Capisco il tuo punto di vista, ma...::it== | Je comprends ton point de vue, mais... |
-| ==Dipende dalla situazione.::it== | Cela dépend de la situation. |
-| ==Non necessariamente.::it== | Pas nécessairement. |
+| ![Sono d'accordo.](audio/it_male_affaf503ad57.mp3) | Je suis d'accord. |
+| ![Sono d'accordo con te](audio/it_male_3a669a4fe55a.mp3) / ![con Lei.](audio/it_male_a8c5e63857ff.mp3) | Je suis d'accord avec toi / vous. |
+| ![Non sono del tutto d'accordo.](audio/it_male_55b08fc8af29.mp3) | Je ne suis pas tout à fait d'accord. |
+| ![Hai ragione, ma...](audio/it_male_538f4d1b40c5.mp3) | Tu as raison, mais... |
+| ![Capisco il tuo punto di vista, ma...](audio/it_male_724be2657e4d.mp3) | Je comprends ton point de vue, mais... |
+| ![Dipende dalla situazione.](audio/it_male_00d4ecd8f240.mp3) | Cela dépend de la situation. |
+| ![Non necessariamente.](audio/it_male_540754b6b9fa.mp3) | Pas nécessairement. |
 
 ### Prendre la parole, nuancer, reformuler
 
 | Fonction | Italien |
 |---|---|
-| Demander la parole | ==Posso aggiungere una cosa?::it== / ==Posso intervenire?::it== |
-| Reformuler | ==In altre parole...::it== / ==Quello che voglio dire è...::it== |
-| Vérifier sa compréhension | ==Se ho capito bene...::it== |
-| Nuancer | ==In parte è vero, tuttavia...::it== / ==Bisogna distinguere tra...::it== |
-| Donner un exemple | ==Per esempio...::it== / ==Ad esempio...::it== |
-| Conclure | ==In conclusione...::it== / ==In definitiva...::it== |
+| Demander la parole | ![Posso aggiungere una cosa?](audio/it_male_3d132738172e.mp3) / ![Posso intervenire?](audio/it_male_a4de1fb59ce9.mp3) |
+| Reformuler | ![In altre parole...](audio/it_male_bd0a283ace5a.mp3) / ![Quello che voglio dire è...](audio/it_male_c16ad4a97a5d.mp3) |
+| Vérifier sa compréhension | ![Se ho capito bene...](audio/it_male_fa93b84ab218.mp3) |
+| Nuancer | ![In parte è vero, tuttavia...](audio/it_male_70d48640caa0.mp3) / ![Bisogna distinguere tra...](audio/it_male_55c4acc80c66.mp3) |
+| Donner un exemple | ![Per esempio...](audio/it_male_70e975f9cd19.mp3) / ![Ad esempio...](audio/it_male_0218243a512f.mp3) |
+| Conclure | ![In conclusione...](audio/it_male_b7247f8e1363.mp3) / ![In definitiva...](audio/it_male_eaa91778e6c7.mp3) |
 
 ### Structurer un discours
 

@@ -93,18 +93,18 @@ Ces marqueurs sont fréquents à l'oral et dans les dialogues de séries ou de f
 
 | Italien | Sens | Exemple |
 |---|---|---|
-| ==In bocca al lupo!::it== | Bonne chance ! | Réponse : `Crepi!` |
-| ==Acqua in bocca!::it== | Motus et bouche cousue ! | — |
-| ==Avere le mani bucate::it== | Être dépensier | `Marco ha le mani bucate.` |
-| ==Costare un occhio della testa::it== | Coûter les yeux de la tête | `Questo orologio costa un occhio della testa.` |
-| ==Prendere due piccioni con una fava::it== | Faire d'une pierre deux coups | — |
-| ==Non vedo l'ora::it== | J'ai hâte | `Non vedo l'ora di andare in Italia!` |
-| ==Essere in gamba::it== | Être doué, dynamique | `È una ragazza in gamba.` |
-| ==Andare in fumo::it== | Partir en fumée, échouer | `Tutti i progetti sono andati in fumo.` |
-| ==Fare il furbo::it== | Faire le malin | `Non fare il furbo!` |
-| ==Che palle!::it== | Quelle galère ! (vulgaire) | À éviter en contexte formel |
-| ==Menomale che...::it== | Heureusement que... | `Menomale che sei arrivato!` |
-| ==Avere il bernoccolo per...::it== | Avoir le don pour... | `Ha un bernoccolo per la matematica.` |
+| ![In bocca al lupo!](audio/it_male_d08c2330b900.mp3) | Bonne chance ! | Réponse : `Crepi!` |
+| ![Acqua in bocca!](audio/it_male_2b65d522fc4a.mp3) | Motus et bouche cousue ! | — |
+| ![Avere le mani bucate](audio/it_male_16f0ef362dd2.mp3) | Être dépensier | `Marco ha le mani bucate.` |
+| ![Costare un occhio della testa](audio/it_male_11eb6e387c63.mp3) | Coûter les yeux de la tête | `Questo orologio costa un occhio della testa.` |
+| ![Prendere due piccioni con una fava](audio/it_male_1fcb4139aceb.mp3) | Faire d'une pierre deux coups | — |
+| ![Non vedo l'ora](audio/it_male_071c3074674e.mp3) | J'ai hâte | `Non vedo l'ora di andare in Italia!` |
+| ![Essere in gamba](audio/it_male_de6b12a00a0d.mp3) | Être doué, dynamique | `È una ragazza in gamba.` |
+| ![Andare in fumo](audio/it_male_e907a431a1ab.mp3) | Partir en fumée, échouer | `Tutti i progetti sono andati in fumo.` |
+| ![Fare il furbo](audio/it_male_cd9819fbb29d.mp3) | Faire le malin | `Non fare il furbo!` |
+| ![Che palle!](audio/it_male_623244f36bb5.mp3) | Quelle galère ! (vulgaire) | À éviter en contexte formel |
+| ![Menomale che...](audio/it_male_a490065cdd6d.mp3) | Heureusement que... | `Menomale che sei arrivato!` |
+| ![Avere il bernoccolo per...](audio/it_male_a61177932c9c.mp3) | Avoir le don pour... | `Ha un bernoccolo per la matematica.` |
 
 > **Mode d'emploi :** une expression idiomatique ne se traduit pas mot à mot et n'est pas toujours interchangeable. Notez-la avec le contexte où vous l'avez entendue et le registre (familier, vulgaire, régional).
 

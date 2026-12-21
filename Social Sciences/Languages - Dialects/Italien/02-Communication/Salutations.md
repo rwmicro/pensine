@@ -15,18 +15,18 @@ L'italien distingue fortement le **familier** (`ciao`, `tu`) et le **formel** (`
 
 | Italien | Sens | Registre et usage |
 |---|---|---|
-| ==Ciao::it== | Salut / Bye | Informel — entre amis, proches, jeunes ; à l'arrivée et au départ |
-| ==Buongiorno::it== | Bonjour | Neutre à formel — matin et début d'après-midi |
-| ==Buon pomeriggio::it== | Bon après-midi | Moins courant, plutôt formel ou dans certains services |
-| ==Buonasera::it== | Bonsoir | À partir de la fin d'après-midi et pour la soirée |
-| ==Salve::it== | Bonjour | Neutre, un peu impersonnel — utile avec un inconnu |
-| ==Arrivederci::it== | Au revoir | Courant, n'importe quel registre |
-| ==ArrivederLa::it== | Au revoir | Très formel, avec votre/vous (`La`) |
-| ==A presto::it== | À bientôt | Courant |
-| ==A domani::it== | À demain | Courant |
-| ==A dopo::it== | À tout à l'heure | Familier |
-| ==Ci vediamo::it== | On se voit | Familier à neutre |
-| ==Buonanotte::it== | Bonne nuit | **Uniquement** au départ, avant d'aller dormir |
+| ![Ciao](audio/it_male_f82f4d1471a6.mp3) | Salut / Bye | Informel — entre amis, proches, jeunes ; à l'arrivée et au départ |
+| ![Buongiorno](audio/it_male_8809dfb56d13.mp3) | Bonjour | Neutre à formel — matin et début d'après-midi |
+| ![Buon pomeriggio](audio/it_male_a23d8cc4c810.mp3) | Bon après-midi | Moins courant, plutôt formel ou dans certains services |
+| ![Buonasera](audio/it_male_65e42e78ccce.mp3) | Bonsoir | À partir de la fin d'après-midi et pour la soirée |
+| ![Salve](audio/it_male_fe39102e85eb.mp3) | Bonjour | Neutre, un peu impersonnel — utile avec un inconnu |
+| ![Arrivederci](audio/it_male_8fc04021c0cf.mp3) | Au revoir | Courant, n'importe quel registre |
+| ![ArrivederLa](audio/it_male_84e3ab6cf30e.mp3) | Au revoir | Très formel, avec votre/vous (`La`) |
+| ![A presto](audio/it_male_ceb8ea625eb7.mp3) | À bientôt | Courant |
+| ![A domani](audio/it_male_724ff0833bd0.mp3) | À demain | Courant |
+| ![A dopo](audio/it_male_5552bc3dbd8f.mp3) | À tout à l'heure | Familier |
+| ![Ci vediamo](audio/it_male_5b9778f3ffbb.mp3) | On se voit | Familier à neutre |
+| ![Buonanotte](audio/it_male_cc6f5d6ee9f1.mp3) | Bonne nuit | **Uniquement** au départ, avant d'aller dormir |
 
 > **Piège :** `Buonanotte` ne s'utilise pas pour saluer quelqu'un le soir en arrivant. On dit `Buonasera`. `Buonanotte` signifie « passez une bonne nuit » et se dit en partant se coucher.
 
@@ -44,30 +44,30 @@ Réponses utiles :
 
 | Italien | Sens |
 |---|---|
-| ==Bene, grazie.::it== | Bien, merci. |
-| ==Molto bene.::it== | Très bien. |
-| ==Non c'è male.::it== | Pas mal. |
-| ==Così così.::it== | Comme ci comme ça. |
-| ==Abbastanza bene.::it== | Assez bien. |
-| ==Sto un po' male.::it== | Je ne me sens pas très bien. |
-| ==E tu?::it== / ==E Lei?::it== | Et toi ? / Et vous ? |
+| ![Bene, grazie.](audio/it_male_a3a92f779365.mp3) | Bien, merci. |
+| ![Molto bene.](audio/it_male_211bbede5f00.mp3) | Très bien. |
+| ![Non c'è male.](audio/it_male_2b28efdefe2a.mp3) | Pas mal. |
+| ![Così così.](audio/it_male_a8b9370501c8.mp3) | Comme ci comme ça. |
+| ![Abbastanza bene.](audio/it_male_a360a9179ca4.mp3) | Assez bien. |
+| ![Sto un po' male.](audio/it_male_f00d4c0bf25c.mp3) | Je ne me sens pas très bien. |
+| ![E tu?](audio/it_male_d9fae6d8207c.mp3) / ![E Lei?](audio/it_male_0cedca9f969c.mp3) | Et toi ? / Et vous ? |
 
 ## Se présenter
 
 | Italien | Sens |
 |---|---|
-| ==Mi chiamo Luca.::it== | Je m'appelle Luca. |
-| ==Sono Claire.::it== | Je suis Claire. |
-| ==Sono francese.::it== | Je suis français(e). |
-| ==Sono di Parigi.::it== | Je suis de Paris. |
-| ==Vengo dalla Francia.::it== | Je viens de France. |
-| ==Vivo a Milano.::it== | Je vis à Milan. |
-| ==Abito a Roma.::it== | J'habite à Rome. |
-| ==Ho trent'anni.::it== | J'ai trente ans. |
-| ==Lavoro in una scuola.::it== | Je travaille dans une école. |
-| ==Studio l'italiano.::it== | J'étudie l'italien. |
-| ==Parlo un po' italiano.::it== | Je parle un peu italien. |
-| ==Non parlo ancora bene italiano.::it== | Je ne parle pas encore bien italien. |
+| ![Mi chiamo Luca.](audio/it_male_38c778524415.mp3) | Je m'appelle Luca. |
+| ![Sono Claire.](audio/it_male_95145168e770.mp3) | Je suis Claire. |
+| ![Sono francese.](audio/it_male_79ce820760c0.mp3) | Je suis français(e). |
+| ![Sono di Parigi.](audio/it_male_fb4b69924502.mp3) | Je suis de Paris. |
+| ![Vengo dalla Francia.](audio/it_male_e44106c9cfaa.mp3) | Je viens de France. |
+| ![Vivo a Milano.](audio/it_male_c23eb5f4740d.mp3) | Je vis à Milan. |
+| ![Abito a Roma.](audio/it_male_c498193fdb77.mp3) | J'habite à Rome. |
+| ![Ho trent'anni.](audio/it_male_a4a63f2e8a3f.mp3) | J'ai trente ans. |
+| ![Lavoro in una scuola.](audio/it_male_3a20e1a11faf.mp3) | Je travaille dans une école. |
+| ![Studio l'italiano.](audio/it_male_fb5dd1382c11.mp3) | J'étudie l'italien. |
+| ![Parlo un po' italiano.](audio/it_male_6e633c8c2a8b.mp3) | Je parle un peu italien. |
+| ![Non parlo ancora bene italiano.](audio/it_male_9bbb0cd776f1.mp3) | Je ne parle pas encore bien italien. |
 
 > **L'âge se dit avec `avere`** : `Ho 25 anni` (« j'ai 25 ans »). La forme *Sono 25 anni* est incorrecte. De même, la faim et la soif se disent avec `avere` : `Ho fame`, `Ho sete`.
 
@@ -89,21 +89,21 @@ Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personn
 
 | Italien | Sens | Note |
 |---|---|---|
-| ==Grazie.::it== | Merci. | — |
-| ==Grazie mille.::it== | Merci mille fois. | Courant |
-| ==Molte grazie.::it== | Merci beaucoup. | Un peu soutenu |
-| ==Prego.::it== | Je vous en prie / De rien / Entrez. | Polyvalent |
-| ==Di niente.::it== | De rien. | Courant |
-| ==Non c'è di che.::it== | Il n'y a pas de quoi. | Soutenu |
-| ==Figurati.::it== / ==Si figuri.::it== | Je t'en prie. / Je vous en prie. | Familier / formel |
-| ==Per favore.::it== | S'il te / vous plaît. | — |
-| ==Per piacere.::it== | S'il te / vous plaît. | Équivalent |
-| ==Scusa.::it== / ==Scusi.::it== | Excuse-moi. / Excusez-moi. | Familier / formel |
-| ==Mi dispiace.::it== | Je suis désolé(e). | — |
-| ==Permesso?::it== | Puis-je passer / entrer ? | Quand on dérange |
-| ==Posso?::it== | Je peux ? | Autorisation |
-| ==Buon appetito!::it== | Bon appétit ! | Avant de manger |
-| ==Salute!::it== | Santé ! / À vos souhaits ! | Toast ou éternuement |
+| ![Grazie.](audio/it_male_a2ec86939c7c.mp3) | Merci. | — |
+| ![Grazie mille.](audio/it_male_854db916ad97.mp3) | Merci mille fois. | Courant |
+| ![Molte grazie.](audio/it_male_9e96427762f2.mp3) | Merci beaucoup. | Un peu soutenu |
+| ![Prego.](audio/it_male_c149c6afa3c7.mp3) | Je vous en prie / De rien / Entrez. | Polyvalent |
+| ![Di niente.](audio/it_male_3a4522ba6d8d.mp3) | De rien. | Courant |
+| ![Non c'è di che.](audio/it_male_0ac7620194d1.mp3) | Il n'y a pas de quoi. | Soutenu |
+| ![Figurati.](audio/it_male_8ec1f86ba8e7.mp3) / ![Si figuri.](audio/it_male_1ae5dbcdcbb1.mp3) | Je t'en prie. / Je vous en prie. | Familier / formel |
+| ![Per favore.](audio/it_male_eed6931ee62d.mp3) | S'il te / vous plaît. | — |
+| ![Per piacere.](audio/it_male_3220779411ee.mp3) | S'il te / vous plaît. | Équivalent |
+| ![Scusa.](audio/it_male_ccf50e80cd4b.mp3) / ![Scusi.](audio/it_male_e8c6cb99c622.mp3) | Excuse-moi. / Excusez-moi. | Familier / formel |
+| ![Mi dispiace.](audio/it_male_c23a70600a36.mp3) | Je suis désolé(e). | — |
+| ![Permesso?](audio/it_male_f410d70c7d49.mp3) | Puis-je passer / entrer ? | Quand on dérange |
+| ![Posso?](audio/it_male_2b996e626c02.mp3) | Je peux ? | Autorisation |
+| ![Buon appetito!](audio/it_male_d54094063dde.mp3) | Bon appétit ! | Avant de manger |
+| ![Salute!](audio/it_male_44c633a29607.mp3) | Santé ! / À vos souhaits ! | Toast ou éternuement |
 
 ## Mini-dialogues
 
@@ -142,17 +142,17 @@ Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personn
 
 | Italien | Occasion |
 |---|---|
-| ==Buon compleanno!::it== | Joyeux anniversaire ! |
-| ==Auguri!::it== | Meilleurs vœux ! (anniversaire, fête) |
-| ==Buon anno!::it== / ==Felice anno nuovo!::it== | Bonne année ! |
-| ==Buon Natale!::it== | Joyeux Noël ! |
-| ==Buona Pasqua!::it== | Joyeuses Pâques ! |
-| ==Buon viaggio!::it== | Bon voyage ! |
-| ==Buona giornata!::it== | Bonne journée ! |
-| ==Buona serata!::it== | Bonne soirée ! |
-| ==Buona fortuna!::it== / ==In bocca al lupo!::it== | Bonne chance ! (réponse : `Crepi!`) |
-| ==Complimenti!::it== / ==Congratulazioni!::it== | Félicitations ! |
-| ==Condoglianze.::it== | Condoléances. |
+| ![Buon compleanno!](audio/it_male_842def52e736.mp3) | Joyeux anniversaire ! |
+| ![Auguri!](audio/it_male_2f58907ede05.mp3) | Meilleurs vœux ! (anniversaire, fête) |
+| ![Buon anno!](audio/it_male_d848e152a8d2.mp3) / ![Felice anno nuovo!](audio/it_male_6ec769474657.mp3) | Bonne année ! |
+| ![Buon Natale!](audio/it_male_fbe529179ce9.mp3) | Joyeux Noël ! |
+| ![Buona Pasqua!](audio/it_male_e5403bbafebb.mp3) | Joyeuses Pâques ! |
+| ![Buon viaggio!](audio/it_male_842d143adbde.mp3) | Bon voyage ! |
+| ![Buona giornata!](audio/it_male_feb9ca2409ac.mp3) | Bonne journée ! |
+| ![Buona serata!](audio/it_male_2ffa8bb93666.mp3) | Bonne soirée ! |
+| ![Buona fortuna!](audio/it_male_9d86287d8952.mp3) / ![In bocca al lupo!](audio/it_male_d08c2330b900.mp3) | Bonne chance ! (réponse : `Crepi!`) |
+| ![Complimenti!](audio/it_male_d8d31d748a93.mp3) / ![Congratulazioni!](audio/it_male_a7b236d4627c.mp3) | Félicitations ! |
+| ![Condoglianze.](audio/it_male_d53423b9198c.mp3) | Condoléances. |
 
 ## Erreurs fréquentes
 
