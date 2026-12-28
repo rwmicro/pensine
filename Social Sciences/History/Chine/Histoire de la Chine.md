@@ -5,6 +5,10 @@ subdomain: "History > Chine"
 tags: [sciences-sociales, histoire, chine, asie-orientale]
 date: "2026-09-28"
 prerequis: ["[[Les Empires]]"]
+image: "images/lieu-chine.jpg"
+image_legende: "La Grande Muraille à Jinshanling"
+image_credit: "Severin Stalder, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
 ---
 
 # Histoire de la Chine

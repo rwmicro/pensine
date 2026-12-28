@@ -5,6 +5,10 @@ subdomain: "History > États-Unis"
 tags: [sciences-sociales, histoire, états-unis, amérique-du-nord]
 date: "2026-09-28"
 prerequis: ["[[Traite atlantique]]"]
+image: "images/lieu-etats-unis.jpg"
+image_legende: "Independence Hall, à Philadelphie"
+image_credit: "Mys 721tx, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Exterior_of_the_Independence_Hall,_Aug_2019.jpg"
 ---
 
 # Histoire des États-Unis

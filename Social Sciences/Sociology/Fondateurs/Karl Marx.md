@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Sociology/Les Pères Fondateurs]]"]
+image: "images/portrait-marx.jpg"
+image_legende: "Karl Marx, vers 1875"
+image_credit: "John Mayall, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Karl_Marx_001_restored.jpg"
 ---
 
 # Karl Marx (1818-1883)

@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, goffman, interactionnisme, dramaturgie]
 date: "2026-08-08"
 prerequis: ["[[Social Sciences/Sociology/Courants/Interactionnisme Symbolique]]"]
+image: "images/portrait-goffman.jpg"
+image_legende: "Erving Goffman vers 1940"
+image_credit: "Photographe inconnu, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:E._Goffman_c._1940.jpg"
 ---
 
 # Erving Goffman (1922-1982)

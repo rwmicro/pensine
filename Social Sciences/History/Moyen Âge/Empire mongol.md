@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: 1206
 yearEnd: 1368
 prerequis: ["[[Les Empires]]"]
+image: "images/portrait-mongol.jpg"
+image_legende: "Gengis Khan, album impérial des Yuan, XIVe siècle"
+image_credit: "Musée national du Palais, Taipei, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg"
 ---
 
 # Empire mongol

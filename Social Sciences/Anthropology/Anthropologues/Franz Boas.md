@@ -5,6 +5,10 @@ subdomain: "Anthropology > Anthropologues"
 tags: [sciences-sociales, anthropologie, boas, relativisme-culturel, anthropologie-américaine]
 date: "2026-04-18"
 prerequis: ["[[Social Sciences/Anthropology/Histoire de la Discipline]]"]
+image: "images/portrait-franz-boas.jpg"
+image_legende: "Franz Boas vers 1915"
+image_credit: "Photographe inconnu, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:FranzBoas.jpg"
 ---
 
 # Franz Boas (1858-1942)

@@ -5,6 +5,10 @@ subdomain: "Anthropology > Anthropologues"
 tags: [sciences-sociales, anthropologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Anthropology/Méthodes - Ethnographie et Terrain]]", "[[Social Sciences/Anthropology/Écoles et Courants]]"]
+image: "images/portrait-malinowski.jpg"
+image_legende: "Bronisław Malinowski vers 1930"
+image_credit: "LSE Library, sans restriction connue"
+image_source: "https://commons.wikimedia.org/wiki/File:Bronislawmalinowski.jpg"
 ---
 # Bronisław Malinowski (1884-1942)
 

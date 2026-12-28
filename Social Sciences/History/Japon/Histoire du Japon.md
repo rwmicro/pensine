@@ -5,6 +5,10 @@ subdomain: "History > Japon"
 tags: [sciences-sociales, histoire, japon, asie-orientale]
 date: "2026-09-28"
 prerequis: ["[[Histoire de la Chine]]"]
+image: "images/lieu-japon.jpg"
+image_legende: "Le château de Himeji"
+image_credit: "Nikos Kitsakis, CC BY-SA 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Himeji_castle_in_may_2015.jpg"
 ---
 
 # Histoire du Japon

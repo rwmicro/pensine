@@ -5,6 +5,10 @@ subdomain: "Anthropology > Terrains"
 tags: [sciences-sociales, anthropologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Anthropology/Anthropologues/Bronisław Malinowski]]"]
+image: "images/lieu-trobriand.jpg"
+image_legende: "Malinowski aux îles Trobriand, 1917-1918"
+image_credit: "LSE Library, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Wmalinowski_trobriand_isles_1918.jpg"
 ---
 # Îles Trobriand
 

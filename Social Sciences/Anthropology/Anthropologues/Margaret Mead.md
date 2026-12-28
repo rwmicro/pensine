@@ -5,6 +5,10 @@ subdomain: "Anthropology > Anthropologues"
 tags: [sciences-sociales, anthropologie, mead, genre, culture-et-personnalité, océanie]
 date: "2026-04-18"
 prerequis: ["[[Social Sciences/Anthropology/Branches/Anthropologie Culturelle]]"]
+image: "images/portrait-margaret-mead.jpg"
+image_legende: "Margaret Mead"
+image_credit: "Smithsonian Institution, sans restriction connue"
+image_source: "https://commons.wikimedia.org/wiki/File:Margaret_Mead_(1901-1978).jpg"
 ---
 
 # Margaret Mead (1901-1978)

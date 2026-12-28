@@ -5,6 +5,10 @@ subdomain: "Arts > Artistes"
 tags: [sciences-sociales, arts, art-moderne, cubisme, peinture, sculpture]
 date: "2026-04-17"
 prerequis: ["[[Social Sciences/Arts/Mouvements/Impressionnisme]]"]
+image: "images/portrait-picasso.jpg"
+image_legende: "Picasso en 1908"
+image_credit: "Photographe inconnu, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Portrait_de_Picasso,_1908_(background_retouched).jpg"
 ---
 
 # Pablo Picasso (1881-1973)

@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, elias, processus-de-civilisation, configuration, sociologie-historique]
 date: "2026-09-28"
 prerequis: ["[[Max Weber]]"]
+image: "images/portrait-elias.jpg"
+image_legende: "Norbert Elias en 1987"
+image_credit: "Rob Bogaerts, Anefo, CC0"
+image_source: "https://commons.wikimedia.org/wiki/File:Norbert_Elias,_1987_(cropped).jpg"
 ---
 
 # Norbert Elias (1897-1990)

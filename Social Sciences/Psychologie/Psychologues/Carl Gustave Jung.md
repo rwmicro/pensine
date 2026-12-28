@@ -5,6 +5,10 @@ subdomain: "Psychologie > Psychologues"
 tags: [sciences-sociales, psychologie, jung, psychanalyse, inconscient-collectif, archétypes]
 date: "2026-04-18"
 prerequis: ["[[Psychologie]]"]
+image: "images/portrait-jung.jpg"
+image_legende: "Carl Gustav Jung vers 1935"
+image_credit: "ETH-Bibliothek Zürich, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif"
 ---
 
 # Carl Gustav Jung (1875-1961)

@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Sociology/Les Pères Fondateurs]]"]
+image: "images/portrait-durkheim.jpg"
+image_legende: "Émile Durkheim"
+image_credit: "Photographe inconnu, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg"
 ---
 
 # Émile Durkheim (1858-1917)

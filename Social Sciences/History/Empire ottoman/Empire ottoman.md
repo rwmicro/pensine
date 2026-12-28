@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: 1299
 yearEnd: 1922
 prerequis: ["[[Empire byzantin]]"]
+image: "images/lieu-ottoman.jpg"
+image_legende: "La Mosquée bleue, à Istanbul"
+image_credit: "Moonik, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Exterior_of_Sultan_Ahmed_I_Mosque_in_Istanbul,_Turkey_002.jpg"
 ---
 
 # Empire ottoman

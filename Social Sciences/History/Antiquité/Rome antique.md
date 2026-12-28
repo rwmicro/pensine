@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: -753
 yearEnd: 476
 prerequis: ["[[Grèce antique]]"]
+image: "images/lieu-rome.jpg"
+image_legende: "Le Forum romain vu du Capitole"
+image_credit: "Wolfgang Moroder, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Foro_Romano_Musei_Capitolini_Roma.jpg"
 ---
 
 # Rome antique

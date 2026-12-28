@@ -7,6 +7,10 @@ date: "2025-06-05"
 year: 1682
 yearEnd: 1917
 prerequis: ["[[Empire mongol]]"]
+image: "images/lieu-russie.jpg"
+image_legende: "Le palais d’Hiver, à Saint-Pétersbourg"
+image_credit: "Florstein, CC BY-SA 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Winter_Palace_Panorama_3.jpg"
 ---
 
 # L'Empire Russe (XVIIIe–XIXe siècle)

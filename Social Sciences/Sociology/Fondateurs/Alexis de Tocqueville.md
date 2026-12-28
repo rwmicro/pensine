@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, démocratie, sociologie-politique, xixe-siècle]
 date: "2026-09-28"
 prerequis: ["[[Les Pères Fondateurs]]"]
+image: "images/portrait-tocqueville.jpg"
+image_legende: "Tocqueville par Théodore Chassériau, 1850"
+image_credit: "Château de Versailles, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Alexis_de_Tocqueville_(Th%C3%A9odore_Chass%C3%A9riau_-_Versailles).jpg"
 ---
 
 # Alexis de Tocqueville (1805-1859)

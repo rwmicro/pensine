@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: -1200
 yearEnd: -30
 prerequis: ["[[Égypte ancienne]]"]
+image: "images/lieu-grece.jpg"
+image_legende: "Le Parthénon, à Athènes"
+image_credit: "Steve Swayne, CC BY 2.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg"
 ---
 
 # Grèce antique

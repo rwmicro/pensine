@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: 330
 yearEnd: 1453
 prerequis: ["[[Rome antique]]"]
+image: "images/lieu-byzantin.jpg"
+image_legende: "Sainte-Sophie, à Istanbul"
+image_credit: "Arild Vågen, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Hagia_Sophia_Mars_2013.jpg"
 ---
 
 # Empire byzantin

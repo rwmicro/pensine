@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, rawls, justice, politique, analytique]
 date: "2026-08-08"
 prerequis: ["[[Arendt]]"]
+image: "images/portrait-rawls.jpg"
+image_legende: "John Rawls en 1971"
+image_credit: "Alec Rawls, domaine public aux États-Unis"
+image_source: "https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg"
 ---
 
 # John Rawls (1921-2002)
