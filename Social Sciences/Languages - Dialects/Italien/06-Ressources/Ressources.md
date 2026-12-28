@@ -3,13 +3,13 @@ title: "Ressources — Italien"
 domain: "Social Sciences"
 subdomain: "Languages - Dialects > Italien > 06-Ressources"
 tags: [sciences-sociales, langues, italien, italiano, ressources, apprentissage, methode]
-date: "2026-12-21"
-prerequis: ["[[Social Sciences/Languages - Dialects/Italien/05-Culture/Culture]]"]
-niveau: "A0-B2"
+date: "2026-12-28"
+prerequis: ["[[Social Sciences/Languages - Dialects/Italien/05-Culture/Arts-et-Fetes]]"]
+niveau: "Découvrir l'Italie"
 ---
 # Ressources — Italien
 
-L'italien offre une grande quantité de ressources gratuites ou peu coûteuses. Le problème n'est donc pas l'offre mais la **sélection** et la **régularité**. Cette fiche regroupe la méthode de travail, les ressources recommandées et les repères d'autoévaluation.
+Les ressources pour apprendre l'italien ne manquent pas, au point que l'on passe facilement plus de temps à les comparer qu'à s'en servir. Mieux vaut en choisir deux ou trois et y revenir. Cette note propose une méthode de travail, une sélection par type, et des repères pour savoir où l'on en est.
 
 ## Méthode de travail
 
@@ -34,15 +34,21 @@ L'italien offre une grande quantité de ressources gratuites ou peu coûteuses. 
 Révisez une notion le jour même, le lendemain, une semaine plus tard, puis un mois plus tard. Les cartes doivent tester le **rappel actif**, pas seulement la reconnaissance.
 
 - Recto : « Je voudrais un café. »
-- Verso : `Vorrei un caffè.`
-- Recto : `la mano`
+- Verso : *Vorrei un caffè.*
+- Recto : *la mano*
 - Verso : « la main (féminin malgré le -o) »
+
+### Se servir de ces notes
+
+- Étudiez une note à la fois et lisez ses exemples à voix haute.
+- Faites les exercices sans regarder les réponses, puis écrivez vos propres phrases.
+- N'attendez pas le dernier niveau pour les notes de culture : elles se lisent à tout moment.
 
 ### Règles essentielles
 
-- Apprenez les noms **avec leur article** : `la finestra`, `il problema`, `lo studente`.
-- Apprenez les verbes **avec une construction** : `andare a scuola`, `andare in Italia`, `pensare a qualcuno`.
-- Apprenez les expressions **en bloc** : `In bocca al lupo!`, `Non c'è problema`, `Mi dispiace`.
+- Apprenez les noms **avec leur article** : *la finestra*, *il problema*, *lo studente*.
+- Apprenez les verbes **avec une construction** : *andare a scuola*, *andare in Italia*, *pensare a qualcuno*.
+- Apprenez les expressions **en bloc** : *In bocca al lupo!*, *Non c'è problema*, *Mi dispiace*.
 - Une notion est acquise lorsque vous pouvez l'expliquer simplement, reconnaître plusieurs exemples, produire cinq phrases correctes et l'employer sans préparation dans un échange.
 
 ## Routine hebdomadaire
@@ -68,7 +74,7 @@ Recherchez ces types de decks directement dans AnkiWeb ; vérifiez toujours la q
 | Italian Core 2000 / 5000 | Vocabulaire fréquence avec audio | Base solide pour débuter |
 | Italian Sentences | Phrases complètes avec contexte | Préférable aux mots isolés |
 | Italian Conjugation | Conjugaisons et temps verbaux | Utile à partir de A2 |
-| Italian Prepositions | Emplois de `di, a, da, in, su, per` | Compenser les pièges |
+| Italian Prepositions | Emplois de *di, a, da, in, su, per* | Compenser les pièges |
 | Italian 5000 Most Common Words | Fréquence + traduction | Vérifier la qualité de l'audio |
 | Decks personnalisés | Vos propres phrases, erreurs et mots rencontrés | Le plus efficace à long terme |
 
@@ -197,36 +203,15 @@ Recherchez ces types de decks directement dans AnkiWeb ; vérifiez toujours la q
 | Discords d'apprentissage de l'italien | Discord | Pratique écrite et vocale |
 | Groupes Facebook locaux | Facebook | Rencontres et événements culturels |
 
-## Parcours conseillé par niveau
+## Quoi faire à chaque niveau
 
-```
-Débutant (0-3 mois)
-  → Alphabet et prononciation + Salutations
-  → Phrases essentielles et vocabulaire de base
-  → Anki : phrases complètes, 15-20 min/jour
-  → Coffee Break Italian ou Podcast Italiano débutant
-  → Écoute active : 10 min/jour, répétition à voix haute
-
-Élémentaire (3-9 mois)
-  → Grammaire et Vocabulaire du parcours
-  → Dialogues en situation, présent et passé
-  → Podcasts pour apprenants + lectures courtes (Calvino)
-  → Premiers échanges écrits sur HelloTalk / Tandem
-  → 1 cours italki par semaine si possible
-
-Intermédiaire (9-18 mois)
-  → Subjonctif, période hypothétique, registres
-  → Podcasts natifs et articles de presse (Il Post)
-  → Séries sous-titrées en italien
-  → Production écrite régulière et conversations
-  → Choisir une variété régionale de référence
-
-Avancé (18 mois et plus)
-  → Contenus authentiques sans sous-titres
-  → Littérature (Levi, Calvino, Ferrante)
-  → Débats, cinéma, radio
-  → Correction ciblée des erreurs fossilisées
-```
+| Niveau du parcours | En parallèle des notes |
+|---|---|
+| **Premiers pas** (A1) | 15 minutes de cartes par jour, Coffee Break Italian, répéter à voix haute |
+| **Le quotidien** (A2) | Easy Italian avec sous-titres, premiers messages sur Tandem ou HelloTalk |
+| **Raconter et relier** (B1) | News in Slow Italian, *Marcovaldo* de Calvino, une conversation par semaine |
+| **Nuancer et argumenter** (B2) | articles du *Post*, séries sous-titrées en italien, textes rédigés et corrigés |
+| **Découvrir l'Italie** | films, romans et radio sans sous-titres, selon vos goûts |
 
 ## Autoévaluation et jalons CECRL
 
@@ -263,7 +248,7 @@ Je peux comprendre des textes complexes, interagir avec spontanéité, défendre
 Posez-vous quatre questions :
 
 1. Est-ce que je comprends le sujet général ?
-2. Le contenu est-il **juste au-dessus** de mon niveau actuel (i+1) ?
+2. Le contenu est-il **juste au-dessus** de mon niveau actuel ?
 3. Puis-je le réécouter, le relire ou ralentir la lecture ?
 4. Puis-je réutiliser les expressions apprises dans ma propre production ?
 

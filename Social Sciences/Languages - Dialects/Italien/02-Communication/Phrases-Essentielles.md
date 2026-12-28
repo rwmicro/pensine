@@ -3,13 +3,18 @@ title: "Phrases Essentielles — Italien"
 domain: "Social Sciences"
 subdomain: "Languages - Dialects > Italien > 02-Communication"
 tags: [sciences-sociales, langues, italien, italiano, communication, phrases, voyage]
-date: "2026-12-21"
+date: "2026-12-28"
 prerequis: ["[[Social Sciences/Languages - Dialects/Italien/02-Communication/Salutations]]"]
-niveau: "A1-A2"
+niveau: "Premiers pas"
 ---
 # Phrases Essentielles — Italien
 
-Ces formules couvrent les situations de survie et de la vie quotidienne. Apprenez-les **comme des blocs**, avec leur traduction et leur contexte, plutôt que mot à mot.
+Vos premiers jours en Italie tiennent en quelques dizaines de phrases. Ces formules couvrent les situations de survie et de la vie quotidienne. Apprenez-les **comme des blocs**, à voix haute, sans chercher à analyser chaque mot : la grammaire viendra dans les notes suivantes.
+
+> [!tip] Dans cette fiche
+> - Faire répéter et dire que l'on n'a pas compris.
+> - Demander poliment avec *vorrei*.
+> - Se débrouiller dans la rue, à l'hôtel, au restaurant et en cas de problème.
 
 ## Réponses et marqueurs de base
 
@@ -59,7 +64,7 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 | ![Sarebbe possibile ...?](audio/it_male_92228093190f.mp3) | Serait-il possible de ... ? |
 | ![Grazie mille.](audio/it_male_854db916ad97.mp3) | Merci mille fois. |
 
-> **Attention :** `Voglio` (« je veux ») est direct, voire brutal. Dans une demande, utilisez **`Vorrei`** (« je voudrais »), `Potrei avere...?` ou `Mi piacerebbe...`.
+> **Attention :** *Voglio* (« je veux ») est direct, voire brutal. Dans une demande, utilisez ***Vorrei*** (« je voudrais »), *Potrei avere...?* ou *Mi piacerebbe...*.
 
 ## Dans la rue et les transports
 
@@ -117,15 +122,15 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 | ![Che cosa mi consiglia?](audio/it_male_4f618c247deb.mp3) | Que me conseillez-vous ? |
 | ![Vorrei un caffè.](audio/it_male_6928231862b3.mp3) | Je voudrais un café. |
 | ![Un cappuccino e un cornetto.](audio/it_male_a546a2d0e1a4.mp3) | Un cappuccino et un croissant. |
-| ![Sono vegetariano](audio/it_male_1c5cbff6b779.mp3) / ![a.](audio/it_male_5b9b63fa5e4a.mp3) | Je suis végétarien(ne). |
-| ![Sono allergico](audio/it_male_83309fd9dc9b.mp3) / ![a alle noci.](audio/it_male_27fe3632d94c.mp3) | Je suis allergique aux noix. |
+| ![Sono vegetariano](audio/it_male_1c5cbff6b779.mp3) (homme) / *Sono vegetariana.* (femme) | Je suis végétarien(ne). |
+| *Sono allergico alle noci.* (homme) / *Sono allergica alle noci.* (femme) | Je suis allergique aux noix. |
 | ![Senza glutine, per favore.](audio/it_male_0561369b30b2.mp3) | Sans gluten, s'il vous plaît. |
 | ![Un po' d'acqua naturale](audio/it_male_774b8acc2dd5.mp3) / ![frizzante.](audio/it_male_c6f67e66a8a2.mp3) | Un peu d'eau plate / gazeuse. |
 | ![Il conto, per favore.](audio/it_male_b2aab2beeb32.mp3) | L'addition, s'il vous plaît. |
 | ![Posso pagare con la carta?](audio/it_male_5149ee1fb494.mp3) | Puis-je payer par carte ? |
 | ![Era tutto ottimo, grazie.](audio/it_male_d7902a33fd83.mp3) | Tout était excellent, merci. |
 
-> **À table :** `Buon appetito!` se dit avant de commencer à manger. `Salute!` s'utilise pour trinquer. En Italie, le cappuccino se boit surtout le matin ; l'après-midi ou après le repas, on prend plutôt un `espresso`.
+> **À table :** *Buon appetito!* se dit avant de commencer à manger. *Salute!* s'utilise pour trinquer. En Italie, le cappuccino se boit surtout le matin ; l'après-midi ou après le repas, on prend plutôt un expresso, qui se demande en disant simplement *un caffè*.
 
 ## Achats
 
@@ -138,7 +143,7 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 | ![C'è uno sconto?](audio/it_male_8c8b79dd3e0a.mp3) | Y a-t-il une réduction ? |
 | ![Prendo questo.](audio/it_male_4164661f2fc6.mp3) | Je prends celui-ci. |
 | ![Pago in contanti](audio/it_male_61ef4ed42848.mp3) / ![con la carta.](audio/it_male_d91e5c3f242a.mp3) | Je paie en espèces / par carte. |
-| ![Mi può fare lo scontrino?](audio/it_male_0c343f426e8b.mp3) | Pouvez-vous me faire le ticket ? |
+| ![Mi può fare lo scontrino?](audio/it_male_0c343f426e8b.mp3) | Pouvez-vous me donner le ticket de caisse ? |
 | ![A che ora chiudete?](audio/it_male_d680ea860a90.mp3) | À quelle heure fermez-vous ? |
 
 ## Santé et urgences
@@ -148,7 +153,7 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 | ![Non mi sento bene.](audio/it_male_68369f38f814.mp3) | Je ne me sens pas bien. |
 | ![Ho mal di testa.](audio/it_male_cecba108666f.mp3) | J'ai mal à la tête. |
 | ![Ho mal di gola.](audio/it_male_7f0d4c369105.mp3) | J'ai mal à la gorge. |
-| ![Ho mal di stomaco.](audio/it_male_85de37e9d12e.mp3) | J'ai mal au ventre. |
+| ![Ho mal di stomaco.](audio/it_male_85de37e9d12e.mp3) | J'ai mal à l'estomac. |
 | ![Ho la febbre.](audio/it_male_0f8bd5358740.mp3) | J'ai de la fièvre. |
 | ![Ho bisogno di un medico.](audio/it_male_4c0dcf7993f7.mp3) | J'ai besoin d'un médecin. |
 | ![Dov'è la farmacia più vicina?](audio/it_male_80d86b888d69.mp3) | Où est la pharmacie la plus proche ? |
@@ -167,7 +172,7 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 | ![Mi presta una penna?](audio/it_male_d3f2caee8279.mp3) | Pouvez-vous me prêter un stylo ? |
 | ![Dov'è il supermercato?](audio/it_male_99080ac92d77.mp3) | Où est le supermarché ? |
 | ![Posso entrare?](audio/it_male_89f87ea0f444.mp3) | Puis-je entrer ? |
-| ![Permesso?](audio/it_male_f410d70c7d49.mp3) | Puis-je passer ? |
+| ![Permesso?](audio/it_male_f410d70c7d49.mp3) | Je peux passer ? Je peux entrer ? |
 | ![Grazie, molto gentile.](audio/it_male_920b12c07546.mp3) | Merci, très gentil. |
 | ![Non c'è di che.](audio/it_male_0ac7620194d1.mp3) | Il n'y a pas de quoi. |
 
@@ -175,40 +180,71 @@ Ces formules couvrent les situations de survie et de la vie quotidienne. Apprene
 
 | Erreur | Correct | Explication |
 |---|---|---|
-| `Voglio un caffè.` | `Vorrei un caffè.` | `Vorrei` est la forme polie. |
-| `Io sono 20 anni.` | `Ho 20 anni.` | L'âge se dit avec `avere`. |
-| `Come si dice ...?` prononcé à la française | `Come si dice ...?` | Prononcer toutes les syllabes et les doubles consonnes. |
-| `È lontano?` avec un /ɛ/ français | `È lontano?` | `è` = « è » ouvert ; `e` = « é ». |
-| `Un'altra coperta` | `Un'altra coperta` | `un'altra` est féminin ; `un altro` masculin. |
-| `Sono allergico a noci` | `Sono allergico alle noci.` | Contracter `a + le` en `alle`. |
+| *Voglio un caffè.* | *Vorrei un caffè.* | *Vorrei* est la forme polie. |
+| *Io sono 20 anni.* | *Ho 20 anni.* | L'âge se dit avec *avere*. |
+| *Sono allergico a noci* | *Sono allergico alle noci.* | Contracter *a + le* en *alle*. |
 
 ## Exercices
 
 1. Vous entrez dans un café : saluez, commandez un cappuccino et un verre d'eau, demandez l'addition et payez par carte.
-2. Vous êtes perdu(e) à Rome : demandez où se trouve la gare, si c'est loin et combien de temps il faut y aller.
+2. Vous êtes perdu(e) à Rome : demandez où se trouve la gare, si c'est loin et combien de temps il faut pour y aller.
 3. Vous avez réservé une chambre : présentez-vous à l'hôtel, confirmez la réservation pour trois nuits et demandez l'heure du petit-déjeuner.
-4. Transformez ces demandes directes en formules polies : `Voglio un biglietto` · `Dammi il menù` · `Posso avere il conto?`
+4. Transformez ces demandes directes en formules polies : *Voglio un biglietto* · *Dammi il menù* · *Voglio il conto*
 5. Écrivez cinq phrases pour expliquer que vous ne comprenez pas et demander de répéter.
 
+> [!traduire] Pouvez-vous répéter, s'il vous plaît ?
+> Può ripetere, per favore?
+> piège: puoi, grazie
+> vers: italien
+
+> [!traduire] Où est la gare ?
+> Dov'è la stazione?
+> piège: quando, il
+> vers: italien
+
+> [!associer] Relie chaque formule à son sens.
+> | Italien | Français |
+> |---|---|
+> | Sempre dritto. | Tout droit. |
+> | Solo andata. | Aller simple. |
+> | Il conto, per favore. | L'addition, s'il vous plaît. |
+> | Non ho capito. | Je n'ai pas compris. |
+> | Quanto costa? | Combien ça coûte ? |
+> | Aiuto! | Au secours ! |
+
+> [!quiz] Que veut dire *Magari!* quand on vous propose un voyage ?
+> - [x] « Si seulement ! »
+>   Le mot exprime un souhait. Selon le ton, il peut aussi vouloir dire « avec plaisir ».
+> - [ ] « Jamais de la vie ! »
+>   Au contraire, vous en rêvez.
+> - [ ] « Au magasin ! »
+>   Le magasin se dit *negozio*.
+
+> [!quiz] Le serveur parle trop vite. Que lui dites-vous ?
+> - [x] *Può parlare più lentamente, per favore?*
+>   Poli et précis.
+> - [ ] *Che cosa mi consiglia?*
+>   Vous lui demanderiez un conseil.
+
 > [!quiz] Comment dit-on poliment « Je voudrais un café » ?
-> `Vorrei un caffè, per favore.` On évite `Voglio un caffè`, trop direct.
+> *Vorrei un caffè, per favore.* On évite *Voglio un caffè*, trop direct.
 
 > [!quiz] Que demandez-vous pour avoir une réduction dans un magasin ?
-> `C'è uno sconto?` (« Y a-t-il une réduction ? »).
+> *C'è uno sconto?* (« Y a-t-il une réduction ? »).
 
 > [!quiz] Quelle phrase utilise-t-on pour appeler à l'aide en cas d'urgence ?
-> `Aiuto!` (« Au secours ! »). Pour appeler une ambulance : `Chiamate un'ambulanza!`
+> *Aiuto!* (« Au secours ! »). Pour appeler une ambulance : *Chiamate un'ambulanza!*
 
 > [!quiz] Comment dire « Je ne me sens pas bien » ?
-> `Non mi sento bene.` On peut préciser : `Ho mal di testa`, `Ho la febbre`.
+> *Non mi sento bene.* On peut préciser : *Ho mal di testa*, *Ho la febbre*.
 
-> [!quiz] Pourquoi `Vorrei` est-il préférable à `Voglio` dans un restaurant ?
-> `Vorrei` est le conditionnel de politesse (« je voudrais »), tandis que `Voglio` signifie « je veux » et peut paraître brusque.
+> [!quiz] Pourquoi *Vorrei* est-il préférable à *Voglio* dans un restaurant ?
+> *Vorrei* est le conditionnel de politesse (« je voudrais »), tandis que *Voglio* signifie « je veux » et peut paraître brusque.
 
 ## À retenir
 
-- Les formules de survie s'apprennent **en bloc** : `Vorrei...`, `Mi può aiutare?`, `Dov'è...?`.
-- Le conditionnel de politesse (`Vorrei`, `Potrei`, `Sarebbe possibile`) adoucit toutes les demandes.
-- Les prépositions se contractent : `a + le = alle`, `di + il = del`, `in + la = nella`.
-- En cas d'incompréhension, demandez simplement : `Può ripetere, per favore?`
-- Les mots italiens se prononcent en entier : `grazie` = « grat-tsié », `caffè` = « kaf-fè ».
+- Les formules de survie s'apprennent **en bloc** : *Vorrei...*, *Mi può aiutare?*, *Dov'è...?*.
+- Le conditionnel de politesse (*Vorrei*, *Potrei*, *Sarebbe possibile*) adoucit toutes les demandes.
+- Les prépositions se contractent : *a + le = alle*, *di + il = del*, *in + la = nella*.
+- En cas d'incompréhension, demandez simplement : *Può ripetere, per favore?*
+- Chaque syllabe s'entend : *grazie* = « grat-tsié », *caffè* = « kaf-fè ».

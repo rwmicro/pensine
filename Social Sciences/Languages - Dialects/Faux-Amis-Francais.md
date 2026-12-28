@@ -196,7 +196,7 @@ mot6: bărbat | l'homme | le barbu ; le barbier | Barbu se dit bărbos.
 
 ## Italien (par contraste — utile pour francophones)
 
-Présent dans le vault (voir le parcours [Italien](Italien/index.md)), l'italien partage des cognats romans très proches du français.
+Présent dans le vault (voir [Faux amis et pièges](Italien/04-Vocabulaire/Faux-Amis.md) dans le parcours d'italien), l'italien partage des cognats romans très proches du français.
 
 | Italien | ≠ Français | Sens réel |
 |---------|-----------|-----------|
