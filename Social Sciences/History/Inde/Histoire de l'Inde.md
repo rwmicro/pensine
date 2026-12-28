@@ -5,6 +5,10 @@ subdomain: "History > Inde"
 tags: [sciences-sociales, histoire, inde, asie-du-sud]
 date: "2026-09-28"
 prerequis: ["[[Les Empires]]"]
+image: "images/lieu-inde.jpg"
+image_legende: "Le Taj Mahal, à Agra"
+image_credit: "Yann, King of Hearts et Jbarta, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit3.jpg"
 ---
 
 # Histoire de l'Inde

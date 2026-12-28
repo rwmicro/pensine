@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-05-17"
 prerequis: ["[[Hegel]]"]
+image: "images/portrait-friedrich-engels.jpg"
+image_legende: "Engels en 1877"
+image_credit: "William Hall, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Friedrich_Engels_portrait_(cropped).jpg"
 ---
 
 # Friedrich Engels (1820-1895)

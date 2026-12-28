@@ -6,6 +6,10 @@ tags: [sciences-sociales, anthropologie, inde, andaman, peuples-isolés, chasseu
 date: "2026-10-15"
 pays: IND
 prerequis: ["[[Social Sciences/Anthropology/Sociétés de Chasseurs-Cueilleurs]]"]
+image: "images/lieu-north-sentinel.jpg"
+image_legende: "North Sentinel vue par satellite, 2022"
+image_credit: "Agence spatiale européenne, Copernicus Sentinel-2, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:North_Sentinel_Island_2022-03-06_Sentinel-2_L2A_True_color.jpg"
 ---
 # North Sentinel
 

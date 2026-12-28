@@ -5,6 +5,10 @@ subdomain: "History > Djibouti"
 tags: [sciences-sociales, histoire]
 date: "2025-12-31"
 prerequis: ["[[Les Empires]]"]
+image: "images/lieu-djibouti.jpg"
+image_legende: "Le lac Assal"
+image_credit: "Fishercd, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Lake_Assal_1-Djibouti.jpg"
 ---
 
 # Histoire de Djibouti

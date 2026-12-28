@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, confucianisme, chine, éthique, philosophie-chinoise]
 date: "2026-09-28"
 prerequis: ["[[Philosophies non-occidentales]]"]
+image: "images/portrait-confucius.jpg"
+image_legende: "Confucius, fresque d’une tombe des Han occidentaux"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China.jpg"
 ---
 
 # Confucius

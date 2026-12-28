@@ -7,6 +7,10 @@ date: "2026-09-28"
 year: -3100
 yearEnd: -30
 prerequis: ["[[La Révolution Agricole]]"]
+image: "images/lieu-egypte.jpg"
+image_legende: "Les pyramides de Gizeh"
+image_credit: "KennyOMG, CC BY-SA 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg"
 ---
 
 # Égypte ancienne

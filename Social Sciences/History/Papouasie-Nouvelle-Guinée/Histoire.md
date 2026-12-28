@@ -5,6 +5,10 @@ subdomain: "History > Papouasie-Nouvelle-Guinée"
 tags: [sciences-sociales, histoire]
 date: "2026-03-02"
 prerequis: ["[[Les Empires]]"]
+image: "images/lieu-papouasie.jpg"
+image_legende: "Le mont Wilhelm"
+image_credit: "Nomadtales, CC BY-SA 2.1 AU, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Mount_Wilhelm.jpg"
 ---
 
 # Histoire de la Papouasie-Nouvelle-Guinée

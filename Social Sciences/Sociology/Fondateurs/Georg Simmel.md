@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, sociologie-formelle, modernité, interactions]
 date: "2026-09-28"
 prerequis: ["[[Les Pères Fondateurs]]"]
+image: "images/portrait-simmel.jpg"
+image_legende: "Georg Simmel"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Simmel_01.JPG"
 ---
 
 # Georg Simmel (1858-1918)

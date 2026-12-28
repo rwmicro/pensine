@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, bourdieu, habitus, capital, reproduction]
 date: "2026-08-08"
 prerequis: ["[[Social Sciences/Sociology/Fondateurs/Max Weber]]", "[[Social Sciences/Sociology/Fondateurs/Karl Marx]]"]
+image: "images/portrait-bourdieu.jpg"
+image_legende: "Pierre Bourdieu en 1996"
+image_credit: "Bernard Lambert, CC BY-SA 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Pierre_Bourdieu_(1).jpg"
 ---
 
 # Pierre Bourdieu (1930-2002)

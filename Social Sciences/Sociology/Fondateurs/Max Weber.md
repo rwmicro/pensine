@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Sociology/Les Pères Fondateurs]]"]
+image: "images/portrait-weber.jpg"
+image_legende: "Max Weber en 1918"
+image_credit: "Ernst Gottmann, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Max_Weber_in_1918.png"
 ---
 
 # Max Weber (1864-1920)

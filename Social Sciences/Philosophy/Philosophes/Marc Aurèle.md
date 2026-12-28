@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-02-22"
 prerequis: ["[[Diogêne]]"]
+image: "images/portrait-marc-aurele.jpg"
+image_legende: "Marc Aurèle, buste du Louvre"
+image_credit: "Photo Marie-Lan Nguyen, CC BY 2.5, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Louvre_MR561_n02.jpg"
 ---
 
 # Marc Aurèle (121-180 ap. J.-C.)

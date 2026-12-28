@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Sartre]]"]
+image: "images/portrait-camus.jpg"
+image_legende: "Albert Camus en 1957"
+image_credit: "United Press International, domaine public aux États-Unis"
+image_source: "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"
 ---
 
 # Albert Camus (1913-1960)

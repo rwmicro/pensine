@@ -5,6 +5,10 @@ subdomain: "Linguistics > Linguistes"
 tags: [sciences-sociales, linguistique]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Linguistics/Branches/Syntaxe]]"]
+image: "images/portrait-chomsky.jpg"
+image_legende: "Noam Chomsky en 2015"
+image_credit: "Augusto Starita, Ministerio de Cultura de la Nación, CC BY-SA 2.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Noam_Chomsky_portrait_2015.jpg"
 ---
 
 # Noam Chomsky (1928-)

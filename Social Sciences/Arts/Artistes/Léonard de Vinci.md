@@ -5,6 +5,10 @@ subdomain: "Arts > Artistes"
 tags: [sciences-sociales, arts]
 date: "2026-02-24"
 prerequis: ["[[Social Sciences/Arts/Théorie de l'Art]]"]
+image: "images/portrait-leonard-de-vinci.jpg"
+image_legende: "Léonard de Vinci, attribué à Francesco Melzi, vers 1515"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo.png"
 ---
 # Léonard de Vinci (1452 – 1519)
 

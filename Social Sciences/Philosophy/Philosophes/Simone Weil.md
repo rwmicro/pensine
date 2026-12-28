@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, simone-weil, travail, mystique, enracinement, philosophie-politique]
 date: "2026-09-28"
 prerequis: ["[[Bergson]]"]
+image: "images/portrait-simone-weil.jpg"
+image_legende: "Simone Weil"
+image_credit: "Photographe inconnu, publiée en 1943, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Simone_Weil_1943.jpg"
 ---
 
 # Simone Weil (1909-1943)

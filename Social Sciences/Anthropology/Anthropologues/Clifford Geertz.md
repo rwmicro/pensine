@@ -5,6 +5,10 @@ subdomain: "Anthropology > Anthropologues"
 tags: [sciences-sociales, anthropologie, geertz, interprétation, culture, anthropologie-symbolique]
 date: "2026-04-18"
 prerequis: ["[[Social Sciences/Anthropology/Branches/Anthropologie Culturelle]]"]
+image: "images/portrait-clifford-geertz.jpg"
+image_legende: "Clifford Geertz en 1973"
+image_credit: "Photographe inconnu, jaquette Basic Books, domaine public aux États-Unis"
+image_source: "https://commons.wikimedia.org/wiki/File:Photo_of_Clifford_Geertz_on_dust_jacket_of_The_Interpretation_of_Cultures.jpg"
 ---
 # Clifford Geertz (1926-2006)
 

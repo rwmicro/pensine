@@ -5,6 +5,10 @@ subdomain: "Anthropology > Anthropologues"
 tags: [sciences-sociales, anthropologie]
 date: "2026-02-04"
 prerequis: ["[[Social Sciences/Anthropology/Branches/Anthropologie Sociale]]"]
+image: "images/portrait-levi-strauss.jpg"
+image_legende: "Claude Lévi-Strauss en 2005"
+image_credit: "UNESCO/Michel Ravassard, CC BY 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Levi-strauss_260_(cropped2).jpg"
 ---
 
 # Claude Lévi-Strauss (1908-2009)

@@ -7,6 +7,10 @@ date: "2025-11-06"
 year: 1990
 period: "Depuis 1990"
 prerequis: ["[[02 - Panelki]]"]
+image: "images/lieu-bender.jpg"
+image_legende: "La forteresse de Bender"
+image_credit: "Ivo Kruusamägi, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Bender_Fortress._Northern_side_02.JPG"
 ---
 
 # Transnistrie (Pridnestrovie)

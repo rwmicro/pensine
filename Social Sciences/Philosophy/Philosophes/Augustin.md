@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, patristique, théologie, néoplatonisme, moyen-âge]
 date: "2026-04-18"
 prerequis: ["[[Platon]]"]
+image: "images/portrait-augustin.jpg"
+image_legende: "Augustin par Philippe de Champaigne, vers 1645"
+image_credit: "LACMA, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg"
 ---
 
 # Augustin d'Hippone (354-430)

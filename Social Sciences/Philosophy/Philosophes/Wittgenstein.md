@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, analytique, langage, logique, wittgenstein]
 date: "2026-04-18"
 prerequis: ["[[Russell]]"]
+image: "images/portrait-wittgenstein.jpg"
+image_legende: "Wittgenstein en 1930"
+image_credit: "Moritz Nähr, Bibliothèque nationale d’Autriche, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein.jpg"
 ---
 
 # Ludwig Wittgenstein (1889-1951)

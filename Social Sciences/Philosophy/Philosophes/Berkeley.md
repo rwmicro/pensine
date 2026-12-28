@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, berkeley, empirisme, idéalisme]
 date: "2026-08-08"
 prerequis: ["[[Locke]]"]
+image: "images/portrait-berkeley.jpg"
+image_legende: "Berkeley par John Smibert, vers 1728"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:George_Berkeley_by_Jonh_Smibert.jpg"
 ---
 
 # George Berkeley (1685-1753)

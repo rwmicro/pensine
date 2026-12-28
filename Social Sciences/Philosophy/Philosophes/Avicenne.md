@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, avicenne, philosophie-arabe, médiévale, métaphysique]
 date: "2026-08-08"
 prerequis: ["[[Aristote]]"]
+image: "images/portrait-avicenne.jpg"
+image_legende: "Avicenne, portrait imaginaire de 1945"
+image_credit: "Dessin d’Abolhassan Sadighi, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Pursina.jpg"
 ---
 
 # Avicenne — Ibn Sina (980-1037)

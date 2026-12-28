@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2025-12-31"
 prerequis: ["[[Heidegger]]", "[[Bergson]]"]
+image: "images/portrait-sartre.jpg"
+image_legende: "Jean-Paul Sartre en 1967"
+image_credit: "Moshe Milner, GPO, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Jean_Paul_Sartre_and_Simone_De_Beauvoir_welcomed_by_Avraham_Shlonsky_and_Leah_Goldberg_(cropped).jpg"
 ---
 
 # Jean-Paul Sartre (1905-1980)

@@ -5,6 +5,10 @@ subdomain: "Arts > Artistes"
 tags: [sciences-sociales, arts, renaissance, sculpture, peinture, architecture]
 date: "2026-04-17"
 prerequis: ["[[Social Sciences/Arts/Théorie de l'Art]]"]
+image: "images/portrait-michel-ange.jpg"
+image_legende: "Michel-Ange, attribué à Daniele da Volterra, vers 1545"
+image_credit: "Metropolitan Museum of Art, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg"
 ---
 
 # Michel-Ange (1475-1564)

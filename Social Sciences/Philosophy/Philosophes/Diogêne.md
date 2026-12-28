@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-02-22"
 prerequis: ["[[Socrate]]"]
+image: "images/portrait-diogene.jpg"
+image_legende: "Statue de Diogène à Sinope"
+image_credit: "Photo Tony f et Singinglemon, CC BY 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Diogenes-statue-Sinop-enhanced.jpg"
 ---
 
 # Diogène de Sinope (413-323 av. J.-C.)

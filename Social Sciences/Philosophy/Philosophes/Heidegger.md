@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, heidegger, phénoménologie, ontologie]
 date: "2026-08-08"
 prerequis: ["[[Husserl]]"]
+image: "images/portrait-heidegger.jpg"
+image_legende: "Heidegger en 1960"
+image_credit: "Willy Pragher, Landesarchiv Baden-Württemberg, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Heidegger_2_(1960).jpg"
 ---
 
 # Martin Heidegger (1889-1976)

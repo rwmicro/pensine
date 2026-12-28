@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-19"
 prerequis: ["[[Hume]]", "[[Leibniz]]"]
 wikidata: Q9312
+image: "images/portrait-kant.jpg"
+image_legende: "Kant par Becker, 1768"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_2.jpg"
 ---
 
 # Emmanuel Kant (1724-1804)

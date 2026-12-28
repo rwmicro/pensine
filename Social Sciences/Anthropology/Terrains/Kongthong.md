@@ -6,6 +6,10 @@ tags: [sciences-sociales, anthropologie, inde, meghalaya, khasi, nom, musique]
 date: "2026-10-15"
 pays: IND
 prerequis: ["[[Îles Trobriand]]"]
+image: "images/lieu-kongthong.jpg"
+image_legende: "Kongthong, au Meghalaya"
+image_credit: "Wann Majaw, CC0"
+image_source: "https://commons.wikimedia.org/wiki/File:Kongthong.jpg"
 ---
 # Kongthong
 

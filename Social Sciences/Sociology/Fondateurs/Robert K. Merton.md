@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, merton, fonctionnalisme, sociologie-des-sciences, prophetie-autorealisatrice]
 date: "2026-09-28"
 prerequis: ["[[Émile Durkheim]]"]
+image: "images/portrait-merton.jpg"
+image_legende: "Robert K. Merton en 1965"
+image_credit: "Eric Koch, Anefo, CC0"
+image_source: "https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg"
 ---
 
 # Robert K. Merton (1910-2003)

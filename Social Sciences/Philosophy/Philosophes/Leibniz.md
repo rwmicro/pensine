@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, leibniz, rationalisme, métaphysique]
 date: "2026-08-08"
 prerequis: ["[[Descartes]]"]
+image: "images/portrait-leibniz.jpg"
+image_legende: "Leibniz par Christoph Bernhard Francke, 1695"
+image_credit: "Herzog Anton Ulrich-Museum, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg"
 ---
 
 # Gottfried Wilhelm Leibniz (1646-1716)

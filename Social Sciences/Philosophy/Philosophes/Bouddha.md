@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, bouddhisme, inde, philosophie-indienne, non-soi]
 date: "2026-09-28"
 prerequis: ["[[Philosophies non-occidentales]]"]
+image: "images/portrait-bouddha.jpg"
+image_legende: "Bouddha de Sarnath"
+image_credit: "Photo Tevaprapas Makklay, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg"
 ---
 
 # Bouddha

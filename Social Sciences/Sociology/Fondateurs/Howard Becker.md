@@ -5,6 +5,10 @@ subdomain: "Sociology > Fondateurs"
 tags: [sciences-sociales, sociologie, becker, interactionnisme, etiquetage, mondes-de-l-art, ecole-de-chicago]
 date: "2026-09-28"
 prerequis: ["[[Social Sciences/Sociology/Courants/Interactionnisme Symbolique]]"]
+image: "images/portrait-becker.jpg"
+image_legende: "Howard Becker à l’EHESS en 2012"
+image_credit: "Thierry Caro, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Howard-S.-Becker-EHESS.JPG"
 ---
 
 # Howard Becker (1928-2023)

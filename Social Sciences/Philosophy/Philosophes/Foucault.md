@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Heidegger]]"]
+image: "images/portrait-foucault.jpg"
+image_legende: "Foucault en 1968"
+image_credit: "Diário de Lisboa, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Michel_Foucault_c._1968.jpg"
 ---
 
 # Michel Foucault (1926-1984)

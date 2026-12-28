@@ -5,6 +5,10 @@ subdomain: "Arts > Artistes"
 tags: [sciences-sociales, arts, baroque, peinture, siècle-d'or, pays-bas]
 date: "2026-04-17"
 prerequis: ["[[Social Sciences/Arts/Artistes/Léonard de Vinci]]", "[[Social Sciences/Arts/Artistes/Michel-Ange]]"]
+image: "images/portrait-rembrandt.jpg"
+image_legende: "Rembrandt, autoportrait de 1659"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg"
 ---
 
 # Rembrandt van Rijn (1606-1669)
