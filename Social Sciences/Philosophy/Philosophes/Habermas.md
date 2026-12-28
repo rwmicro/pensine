@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, habermas, théorie-critique, politique]
 date: "2026-08-08"
 prerequis: ["[[Popper]]", "[[Foucault]]", "[[Rawls]]"]
+image: "images/portrait-habermas.jpg"
+image_legende: "Jürgen Habermas"
+image_credit: "Photo Wolfram Huke, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:JuergenHabermas_retouched.jpg"
 ---
 
 # Jürgen Habermas (1929-)

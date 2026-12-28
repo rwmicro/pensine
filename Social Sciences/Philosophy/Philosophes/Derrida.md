@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, derrida, deconstruction, differance, post-structuralisme, philosophie-francaise]
 date: "2026-09-28"
 prerequis: ["[[Husserl]]", "[[Heidegger]]"]
+image: "images/portrait-derrida.jpg"
+image_legende: "Jacques Derrida à l’EHESS"
+image_credit: "Photo Auto-épreuve, CC BY 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Derrida_EHESS_(cropped).png"
 ---
 
 # Jacques Derrida (1930-2004)

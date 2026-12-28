@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, philosophie-chinoise, chine, daodejing, zhuangzi]
 date: "2026-09-28"
 prerequis: ["[[Confucius]]"]
+image: "images/portrait-laozi.jpg"
+image_legende: "Laozi sur son buffle, par Zhang Lu"
+image_credit: "Dynastie Ming, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Zhang_Lu-Laozi_Riding_an_Ox_(cropped).jpg"
 ---
 
 # Laozi

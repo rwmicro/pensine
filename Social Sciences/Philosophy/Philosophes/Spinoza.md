@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-19"
 prerequis: ["[[Descartes]]"]
 wikidata: Q35802
+image: "images/portrait-spinoza.jpg"
+image_legende: "Spinoza vers 1665"
+image_credit: "Peintre anonyme, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Spinoza.jpg"
 ---
 
 # Baruch Spinoza (1632-1677)

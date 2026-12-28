@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, hobbes, contrat-social, politique]
 date: "2026-08-08"
 prerequis: ["[[Machiavel]]", "[[Descartes]]"]
+image: "images/portrait-hobbes.jpg"
+image_legende: "Hobbes par John Michael Wright"
+image_credit: "National Portrait Gallery, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_(portrait).jpg"
 ---
 
 # Thomas Hobbes (1588-1679)

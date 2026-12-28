@@ -7,6 +7,10 @@ date: "2026-09-28"
 parcours: "Philosophie contemporaine : de Bergson à Habermas"
 parcours-description: "Bergson et la phénoménologie de Husserl et Heidegger, l'existentialisme (Sartre, Beauvoir, Camus), la philosophie analytique de Russell à Popper, puis Arendt, Simone Weil, Foucault, Derrida, Rawls et Habermas."
 parcours-suite: "Philosophie : courants et écoles"
+image: "images/portrait-bergson.jpg"
+image_legende: "Henri Bergson"
+image_credit: "Henri Manuel, Library of Congress, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Henri_Bergson_02.jpg"
 ---
 
 # Henri Bergson (1859-1941)

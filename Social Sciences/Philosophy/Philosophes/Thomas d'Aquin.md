@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, scolastique, théologie, métaphysique, moyen-âge]
 date: "2026-04-18"
 prerequis: ["[[Averroès]]"]
+image: "images/portrait-thomas-d-aquin.jpg"
+image_legende: "Thomas d’Aquin par Carlo Crivelli, 1476"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg"
 ---
 
 # Thomas d'Aquin (1225-1274)

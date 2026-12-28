@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, pessimisme, volonte, esthetique, philosophie-allemande]
 date: "2026-09-28"
 prerequis: ["[[Kant]]", "[[Hegel]]"]
+image: "images/portrait-schopenhauer.jpg"
+image_legende: "Schopenhauer en 1859"
+image_credit: "Johann Schäfer, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg"
 ---
 
 # Arthur Schopenhauer (1788-1860)

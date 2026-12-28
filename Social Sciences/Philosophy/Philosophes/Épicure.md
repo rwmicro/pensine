@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, antiquite, epicurisme, ethique, bonheur, atomisme]
 date: "2026-09-28"
 prerequis: ["[[Présocratiques]]"]
+image: "images/portrait-epicure.jpg"
+image_legende: "Épicure, copie romaine, British Museum"
+image_credit: "Photo Marie-Lan Nguyen, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Epikouros_BM_1843.jpg"
 ---
 
 # Épicure (341-270 av. J.-C.)

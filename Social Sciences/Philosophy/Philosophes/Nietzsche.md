@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2025-12-31"
 prerequis: ["[[Schopenhauer]]"]
 wikidata: Q9358
+image: "images/portrait-nietzsche.jpg"
+image_legende: "Nietzsche vers 1875"
+image_credit: "Friedrich Hermann Hartmann, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg"
 ---
 
 # Friedrich Nietzsche (1844-1900)

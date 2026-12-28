@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Sartre]]"]
+image: "images/portrait-beauvoir.jpg"
+image_legende: "Simone de Beauvoir en 1967"
+image_credit: "Moshe Milner, GPO, CC BY-SA 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_Jean_Paul_Sartre_and_Simone_De_Beauvoir_welcomed_by_Avraham_Shlonsky_and_Leah_Goldberg.jpg"
 ---
 
 # Simone de Beauvoir (1908-1986)

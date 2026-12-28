@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-19"
 prerequis: ["[[Présocratiques]]"]
 wikidata: Q913
+image: "images/portrait-socrate.jpg"
+image_legende: "Socrate, marbre romain du Ier siècle, Louvre"
+image_credit: "Photo Eric Gaba (Sting), CC BY-SA 2.5, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg"
 ---
 
 # Socrate (470-399 av. J.-C.)

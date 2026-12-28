@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, arendt, totalitarisme, politique]
 date: "2026-08-08"
 prerequis: ["[[Heidegger]]"]
+image: "images/portrait-arendt.jpg"
+image_legende: "Hannah Arendt en 1958"
+image_credit: "Barbara Niggl Radloff, Münchner Stadtmuseum, CC BY-SA 4.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg"
 ---
 
 # Hannah Arendt (1906-1975)

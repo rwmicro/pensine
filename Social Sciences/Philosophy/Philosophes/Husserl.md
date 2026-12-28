@@ -4,6 +4,10 @@ domain: "Social Sciences"
 subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, phenomenologie, conscience, intentionnalite, philosophie-allemande]
 date: "2026-09-28"
+image: "images/portrait-husserl.jpg"
+image_legende: "Husserl dans les années 1910"
+image_credit: "Photographe inconnu, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Edmund_Husserl_1910s.jpg"
 ---
 
 # Edmund Husserl (1859-1938)

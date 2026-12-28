@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Berkeley]]"]
+image: "images/portrait-hume.jpg"
+image_legende: "Hume par Allan Ramsay, 1766"
+image_credit: "National Galleries Scotland, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg"
 ---
 
 # David Hume (1711-1776)

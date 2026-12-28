@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Kant]]"]
 wikidata: Q9235
+image: "images/portrait-hegel.jpg"
+image_legende: "Hegel par Jakob Schlesinger, 1831"
+image_credit: "Alte Nationalgalerie, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg"
 ---
 
 # Georg Wilhelm Friedrich Hegel (1770-1831)

@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, pascal, religion, existentialisme]
 date: "2026-08-08"
 prerequis: ["[[Descartes]]", "[[Montaigne]]"]
+image: "images/portrait-pascal.jpg"
+image_legende: "Pascal vers 1690, d’après François II Quesnel"
+image_credit: "Copie anonyme, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG"
 ---
 
 # Blaise Pascal (1623-1662)

@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, averroès, philosophie-arabe, médiévale, aristotélisme]
 date: "2026-08-08"
 prerequis: ["[[Avicenne]]"]
+image: "images/portrait-averroes.jpg"
+image_legende: "Statue d’Averroès à Cordoue"
+image_credit: "Photo Saleemzohaib, CC BY 3.0, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Statue_of_Averroes_in_C%C3%B3rdoba,_Spain.jpg"
 ---
 
 # Averroès — Ibn Rushd (1126-1198)

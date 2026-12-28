@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-22"
 prerequis: ["[[Socrate]]"]
 wikidata: Q859
+image: "images/portrait-platon.jpg"
+image_legende: "Platon, copie romaine d’après Silanion"
+image_credit: "Photo Marie-Lan Nguyen, CC BY 2.5, recadrée"
+image_source: "https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.jpg"
 ---
 
 # Platon (428-348 av. J.-C.)

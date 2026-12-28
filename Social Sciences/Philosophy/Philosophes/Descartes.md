@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-19"
 prerequis: ["[[Thomas d'Aquin]]"]
 wikidata: Q9191
+image: "images/portrait-descartes.jpg"
+image_legende: "Descartes, d’après Frans Hals, 1649"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg"
 ---
 
 # René Descartes (1596-1650)

@@ -40,6 +40,21 @@ period: "Depuis 1948"   # optionnel, libellé affiché à côté des années
 
 `period` n'est qu'un libellé : sans `year`, la note n'apparaît pas sur la frise. N'y remets pas les années déjà données par `year`/`yearEnd`, elles s'afficheraient deux fois.
 
+### Photo d'une note de personnage ou de lieu (`image`)
+
+Une note sur une personne ou un lieu peut porter une photo, affichée par learn-nebula en haut de la colonne de droite (à côté du titre sur téléphone) :
+
+```yaml
+image: "images/portrait-foucault.jpg"   # chemin relatif à la note
+image_legende: "Foucault en 1968"
+image_credit: "Diário de Lisboa, domaine public"   # auteur, licence ; sans crédit, rien ne s'affiche
+image_source: "https://commons.wikimedia.org/wiki/File:…"
+```
+
+- Uniquement une image libre (domaine public, CC BY, CC BY-SA), licence vérifiée sur la page Wikimedia Commons du fichier. Pas d'image libre : pas de photo.
+- Portrait recadré en 4:5, visage en haut et centré, 800 px de large au plus ; un lieu en 3:2. Ajouter « recadrée » au crédit d'une image CC BY ou CC BY-SA.
+- Garder les couleurs d'origine : le sépia est fait par le site.
+
 ## Règles de formatage
 
 - `---` autorisé **uniquement** pour le frontmatter — jamais comme séparateur dans le corps

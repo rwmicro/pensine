@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Descartes]]"]
+image: "images/portrait-locke.jpg"
+image_legende: "Locke par Godfrey Kneller, 1697"
+image_credit: "Musée de l’Ermitage, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:JohnLocke.png"
 ---
 
 # John Locke (1632-1704)

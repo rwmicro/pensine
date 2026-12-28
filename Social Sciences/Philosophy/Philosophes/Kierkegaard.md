@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, existentialisme, christianisme, subjectivite, angoisse]
 date: "2026-09-28"
 prerequis: ["[[Hegel]]"]
+image: "images/portrait-kierkegaard.jpg"
+image_legende: "Kierkegaard vers 1840"
+image_credit: "Dessin de Niels Christian Kierkegaard, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:S%C3%B8ren_Kierkegaard_(1813-1855)_-_(cropped).jpg"
 ---
 
 # Søren Kierkegaard (1813-1855)

@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-04-12"
 prerequis: ["[[Locke]]"]
 wikidata: Q6527
+image: "images/portrait-rousseau.jpg"
+image_legende: "Rousseau par Maurice Quentin de La Tour"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg"
 ---
 
 # Jean-Jacques Rousseau (1712-1778)

@@ -6,6 +6,10 @@ tags: [sciences-sociales, philosophie]
 date: "2026-02-22"
 prerequis: ["[[Platon]]"]
 wikidata: Q868
+image: "images/portrait-aristote.jpg"
+image_legende: "Aristote, copie romaine d’après Lysippe"
+image_credit: "Photo Jastrow, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg"
 ---
 
 # Aristote (384-322 av. J.-C.)

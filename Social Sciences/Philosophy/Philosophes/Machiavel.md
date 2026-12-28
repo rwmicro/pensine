@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, machiavel, politique, réalisme]
 date: "2026-08-08"
 prerequis: ["[[Thomas d'Aquin]]"]
+image: "images/portrait-machiavel.jpg"
+image_legende: "Machiavel par Santi di Tito"
+image_credit: "Domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg"
 ---
 
 # Nicolas Machiavel (1469-1527)

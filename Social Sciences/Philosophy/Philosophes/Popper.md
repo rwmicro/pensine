@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, popper, epistemologie, falsifiabilite, societe-ouverte, rationalisme-critique]
 date: "2026-09-28"
 prerequis: ["[[Wittgenstein]]"]
+image: "images/portrait-popper.jpg"
+image_legende: "Karl Popper vers 1980"
+image_credit: "Franz Barta, LSE Library, sans restriction connue"
+image_source: "https://commons.wikimedia.org/wiki/File:Karl_Popper.jpg"
 ---
 
 # Karl Popper (1902-1994)

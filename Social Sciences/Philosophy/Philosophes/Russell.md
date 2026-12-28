@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, russell, logique, analytique, logicisme, pacifisme]
 date: "2026-09-28"
 prerequis: ["[[Bergson]]"]
+image: "images/portrait-russell.jpg"
+image_legende: "Bertrand Russell en 1936"
+image_credit: "Bassano Ltd, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Bertrand_Russell_photo.jpg"
 ---
 
 # Bertrand Russell (1872-1970)

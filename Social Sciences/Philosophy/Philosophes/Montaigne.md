@@ -5,6 +5,10 @@ subdomain: "Philosophy > Philosophes"
 tags: [sciences-sociales, philosophie, montaigne, scepticisme, renaissance]
 date: "2026-08-08"
 prerequis: ["[[Marc Aurèle]]"]
+image: "images/portrait-montaigne.jpg"
+image_legende: "Montaigne vers 1578"
+image_credit: "Peintre anonyme, domaine public"
+image_source: "https://commons.wikimedia.org/wiki/File:Montaigne-Dumonstier.jpg"
 ---
 
 # Michel de Montaigne (1533-1592)
