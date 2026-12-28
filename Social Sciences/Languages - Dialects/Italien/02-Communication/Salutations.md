@@ -3,15 +3,22 @@ title: "Salutations — Italien"
 domain: "Social Sciences"
 subdomain: "Languages - Dialects > Italien > 02-Communication"
 tags: [sciences-sociales, langues, italien, italiano, communication, salutations, presentations]
-date: "2026-12-21"
+date: "2026-12-28"
 prerequis: ["[[Social Sciences/Languages - Dialects/Italien/01-Phonologie/Alphabet-Prononciation]]"]
-niveau: "A1"
+niveau: "Premiers pas"
 ---
 # Salutations — Italien
 
+Le premier mot que l'on dit à quelqu'un fixe déjà la relation. *Ciao* suppose que l'on se tutoie, *buongiorno* convient à tout le monde. En cas de doute, commencez par la formule polie : votre interlocuteur vous proposera de passer au *tu*.
+
+> [!tip] Dans cette fiche
+> - Saluer selon l'heure et la personne.
+> - Se présenter et poser les premières questions.
+> - Passer de *tu* à *Lei*.
+
 ## Saluer selon le moment et le registre
 
-L'italien distingue fortement le **familier** (`ciao`, `tu`) et le **formel** (`buongiorno`, `Lei`). Le choix dépend de la personne, du lieu et de l'âge.
+L'italien distingue fortement le **familier** (*ciao*, *tu*) et le **formel** (*buongiorno*, *Lei*). Le choix dépend de la personne, du lieu et de l'âge.
 
 | Italien | Sens | Registre et usage |
 |---|---|---|
@@ -21,24 +28,24 @@ L'italien distingue fortement le **familier** (`ciao`, `tu`) et le **formel** (`
 | ![Buonasera](audio/it_male_65e42e78ccce.mp3) | Bonsoir | À partir de la fin d'après-midi et pour la soirée |
 | ![Salve](audio/it_male_fe39102e85eb.mp3) | Bonjour | Neutre, un peu impersonnel — utile avec un inconnu |
 | ![Arrivederci](audio/it_male_8fc04021c0cf.mp3) | Au revoir | Courant, n'importe quel registre |
-| ![ArrivederLa](audio/it_male_84e3ab6cf30e.mp3) | Au revoir | Très formel, avec votre/vous (`La`) |
+| ![ArrivederLa](audio/it_male_84e3ab6cf30e.mp3) | Au revoir | Très formel, à une seule personne que l'on vouvoie |
 | ![A presto](audio/it_male_ceb8ea625eb7.mp3) | À bientôt | Courant |
 | ![A domani](audio/it_male_724ff0833bd0.mp3) | À demain | Courant |
 | ![A dopo](audio/it_male_5552bc3dbd8f.mp3) | À tout à l'heure | Familier |
 | ![Ci vediamo](audio/it_male_5b9778f3ffbb.mp3) | On se voit | Familier à neutre |
 | ![Buonanotte](audio/it_male_cc6f5d6ee9f1.mp3) | Bonne nuit | **Uniquement** au départ, avant d'aller dormir |
 
-> **Piège :** `Buonanotte` ne s'utilise pas pour saluer quelqu'un le soir en arrivant. On dit `Buonasera`. `Buonanotte` signifie « passez une bonne nuit » et se dit en partant se coucher.
+> **Piège :** *Buonanotte* ne s'utilise pas pour saluer quelqu'un le soir en arrivant. On dit *Buonasera*. *Buonanotte* signifie « passez une bonne nuit » et se dit en partant se coucher.
 
 ## Comment ça va ?
 
 | Question | Réponse | Registre |
 |---|---|---|
-| `Come stai?` | `Sto bene, grazie.` | Tutoiement |
-| `Come va?` | `Non c'è male.` | Courant / familier |
-| `Come sta?` | `Sto molto bene, grazie.` | Vouvoiement |
-| `Tutto bene?` | `Sì, tutto bene.` | Familier |
-| `Come ti senti?` | `Mi sento un po' stanco/a.` | Familier |
+| *Come stai?* | *Sto bene, grazie.* | Tutoiement |
+| *Come va?* | *Non c'è male.* | Courant / familier |
+| *Come sta?* | *Sto molto bene, grazie.* | Vouvoiement |
+| *Tutto bene?* | *Sì, tutto bene.* | Familier |
+| *Come ti senti?* | *Mi sento un po' stanco/a.* | Familier |
 
 Réponses utiles :
 
@@ -69,21 +76,21 @@ Réponses utiles :
 | ![Parlo un po' italiano.](audio/it_male_6e633c8c2a8b.mp3) | Je parle un peu italien. |
 | ![Non parlo ancora bene italiano.](audio/it_male_9bbb0cd776f1.mp3) | Je ne parle pas encore bien italien. |
 
-> **L'âge se dit avec `avere`** : `Ho 25 anni` (« j'ai 25 ans »). La forme *Sono 25 anni* est incorrecte. De même, la faim et la soif se disent avec `avere` : `Ho fame`, `Ho sete`.
+> **L'âge se dit avec *avere*** : *Ho 25 anni* (« j'ai 25 ans »). La forme *Sono 25 anni* est incorrecte. De même, la faim et la soif se disent avec *avere* : *Ho fame*, *Ho sete*.
 
 ## Demander des informations
 
-| Familier (`tu`) | Formel (`Lei`) | Sens |
+| Familier (*tu*) | Formel (*Lei*) | Sens |
 |---|---|---|
-| `Come ti chiami?` | `Come si chiama?` | Comment t'appelles-tu ? / Comment vous appelez-vous ? |
-| `Di dove sei?` | `Di dov'è?` | D'où es-tu ? / D'où êtes-vous ? |
-| `Dove abiti?` | `Dove abita?` | Où habites-tu ? / Où habitez-vous ? |
-| `Che lavoro fai?` | `Che lavoro fa?` | Quel métier fais-tu ? / faites-vous ? |
-| `Quanti anni hai?` | `Quanti anni ha?` | Quel âge as-tu ? / avez-vous ? |
-| `Parli italiano?` | `Parla italiano?` | Tu parles italien ? / Vous parlez italien ? |
-| `Come stai?` | `Come sta?` | Comment vas-tu ? / allez-vous ? |
+| *Come ti chiami?* | *Come si chiama?* | Comment t'appelles-tu ? / Comment vous appelez-vous ? |
+| *Di dove sei?* | *Di dov'è?* | D'où es-tu ? / D'où êtes-vous ? |
+| *Dove abiti?* | *Dove abita?* | Où habites-tu ? / Où habitez-vous ? |
+| *Che lavoro fai?* | *Che lavoro fa?* | Quel métier fais-tu ? / faites-vous ? |
+| *Quanti anni hai?* | *Quanti anni ha?* | Quel âge as-tu ? / avez-vous ? |
+| *Parli italiano?* | *Parla italiano?* | Tu parles italien ? / Vous parlez italien ? |
+| *Come stai?* | *Come sta?* | Comment vas-tu ? / allez-vous ? |
 
-Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personne du singulier** : `Lei è italiano?`, `Lei ha fratelli?`, `Desidera qualcosa?`. Le pronom est souvent omis, mais le verbe reste à la 3ᵉ personne.
+Le vouvoiement de politesse utilise ***Lei*** avec le verbe à la **3ᵉ personne du singulier** : *Lei è italiano?*, *Lei ha fratelli?*, *Desidera qualcosa?*. Le pronom est souvent omis, mais le verbe reste à la 3ᵉ personne.
 
 ## Remercier, s'excuser, attirer l'attention
 
@@ -109,33 +116,33 @@ Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personn
 
 ### Rencontre informelle
 
-— `Ciao! Come ti chiami?`
+— *Ciao! Come ti chiami?*
 — Salut ! Comment tu t'appelles ?
 
-— `Mi chiamo Giulia. E tu?`
+— *Mi chiamo Giulia. E tu?*
 — Je m'appelle Giulia. Et toi ?
 
-— `Sono Marco. Piacere!`
+— *Sono Marco. Piacere!*
 — Je suis Marco. Enchanté !
 
-— `Piacere mio. Di dove sei?`
-— Enchantée. D'où es-tu ?
+— *Piacere mio. Di dove sei?*
+— Moi de même. D'où es-tu ?
 
-— `Sono di Firenze, ma abito a Bologna.`
+— *Sono di Firenze, ma abito a Bologna.*
 — Je suis de Florence, mais j'habite à Bologne.
 
 ### Rencontre formelle
 
-— `Buongiorno, mi chiamo Anna Rossi.`
+— *Buongiorno, mi chiamo Anna Rossi.*
 — Bonjour, je m'appelle Anna Rossi.
 
-— `Piacere, sono Paolo Bianchi. Lei è italiana?`
+— *Piacere, sono Paolo Bianchi. Lei è italiana?*
 — Enchanté, je suis Paolo Bianchi. Êtes-vous italienne ?
 
-— `Sì, sono di Milano. E Lei?`
+— *Sì, sono di Milano. E Lei?*
 — Oui, je suis de Milan. Et vous ?
 
-— `Sono francese, vengo da Lione.`
+— *Sono francese, vengo da Lione.*
 — Je suis français, je viens de Lyon.
 
 ## Vœux et formules d'usage
@@ -150,7 +157,7 @@ Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personn
 | ![Buon viaggio!](audio/it_male_842d143adbde.mp3) | Bon voyage ! |
 | ![Buona giornata!](audio/it_male_feb9ca2409ac.mp3) | Bonne journée ! |
 | ![Buona serata!](audio/it_male_2ffa8bb93666.mp3) | Bonne soirée ! |
-| ![Buona fortuna!](audio/it_male_9d86287d8952.mp3) / ![In bocca al lupo!](audio/it_male_d08c2330b900.mp3) | Bonne chance ! (réponse : `Crepi!`) |
+| ![Buona fortuna!](audio/it_male_9d86287d8952.mp3) / ![In bocca al lupo!](audio/it_male_d08c2330b900.mp3) | Bonne chance ! (réponse : *Crepi!*) |
 | ![Complimenti!](audio/it_male_d8d31d748a93.mp3) / ![Congratulazioni!](audio/it_male_a7b236d4627c.mp3) | Félicitations ! |
 | ![Condoglianze.](audio/it_male_d53423b9198c.mp3) | Condoléances. |
 
@@ -158,39 +165,66 @@ Le vouvoiement de politesse utilise **`Lei`** avec le verbe à la **3ᵉ personn
 
 | Erreur | Correct | Explication |
 |---|---|---|
-| `Sono 20 anni.` | `Ho 20 anni.` | L'âge utilise `avere`. |
-| `Ciao, come sta?` (à un inconnu) | `Buongiorno, come sta?` | `Ciao` est trop familier avec un inconnu. |
-| `Buonanotte` en arrivant le soir | `Buonasera` | `Buonanotte` se dit seulement au départ pour dormir. |
-| `Come ti chiami?` avec un supérieur | `Come si chiama?` | Utiliser `Lei` et la 3ᵉ personne. |
-| `Sono di Francia` | `Sono francese` / `Vengo dalla Francia` | Pour l'origine nationale, `essere` + nationalité ; `di` s'emploie surtout avec une ville. |
-| `Io chiamo Marco` | `Mi chiamo Marco` | « Je m'appelle » est pronominal (`chiamarsi`). |
-| `Piacere!` sans réponse | `Piacere mio` / `Molto lieto/a` | Réponse naturelle. |
+| *Sono 20 anni.* | *Ho 20 anni.* | L'âge utilise *avere*. |
+| *Ciao, come sta?* (à un inconnu) | *Buongiorno, come sta?* | *Ciao* est trop familier avec un inconnu. |
+| *Buonanotte* en arrivant le soir | *Buonasera* | *Buonanotte* se dit seulement au départ pour dormir. |
+| *Come ti chiami?* avec un supérieur | *Come si chiama?* | Utiliser *Lei* et la 3ᵉ personne. |
+| *Sono di Francia* | *Sono francese* / *Vengo dalla Francia* | Pour l'origine nationale, *essere* + nationalité ; *di* s'emploie surtout avec une ville. |
+| *Io chiamo Marco* | *Mi chiamo Marco* | « Je m'appelle » est pronominal (*chiamarsi*). |
 
 ## Exercices
 
-1. Presentez-vous en six phrases : nom, origine, lieu d'habitation, âge, profession, langues parlées.
+1. Présentez-vous en six phrases : nom, origine, lieu d'habitation, âge, profession, langues parlées.
 2. Écrivez quatre questions pour faire connaissance avec un voisin de votre âge, puis les mêmes au vouvoiement.
 3. Transformez ce dialogue familier au vouvoiement :
-   `Ciao, mi chiamo Sara. Come ti chiami? Di dove sei?`
-4. Complétez : `Buon _____, sono Anna.` (le matin) — `_____ notte, a domani.` (en partant dormir) — `Ho fame, _____ un panino?` (je peux avoir).
-5. Classez ces formules selon leur registre : `Ciao` · `Buongiorno` · `Salve` · `Arrivederci` · `A presto` · `ArrivederLa`.
+   *Ciao, mi chiamo Sara. Come ti chiami? Di dove sei?*
+4. Complétez : *Buon _____, sono Anna.* (le matin) — *_____ notte, a domani.* (en partant dormir) — *Ho fame, _____ un panino?* (je peux avoir).
+5. Classez ces formules selon leur registre : *Ciao* · *Buongiorno* · *Salve* · *Arrivederci* · *A presto* · *ArrivederLa*.
 
-> [!quiz] Pourquoi dit-on `Ho trent'anni` et non `Sono trent'anni` ?
-> En italien, l'âge s'exprime avec le verbe `avere` (avoir) : littéralement « j'ai trente ans ». `Essere` est incorrect dans ce cas.
+> [!traduire] Je m'appelle Luca.
+> Mi chiamo Luca.
+> piège: sono, ti
+> vers: italien
 
-> [!quiz] Quelle est la différence entre `Buonasera` et `Buonanotte` ?
-> `Buonasera` est un salut du soir, à l'arrivée. `Buonanotte` se dit uniquement en partant, avant d'aller dormir.
+> [!traduire] Comment vous appelez-vous ?
+> Come si chiama?
+> piège: ti, chiami
+> vers: italien
+>
+> Avec *Lei*, le verbe est à la troisième personne.
 
-> [!quiz] Comment vouvoyer poliment `Come ti chiami?` ?
-> On dit `Come si chiama?` : le pronom `Lei` entraîne le verbe à la 3ᵉ personne du singulier.
+> [!associer] Relie la question familière à la question polie.
+> | À un ami | À un inconnu |
+> |---|---|
+> | Come stai? | Come sta? |
+> | Come ti chiami? | Come si chiama? |
+> | Di dove sei? | Di dov'è? |
+> | Che lavoro fai? | Che lavoro fa? |
 
-> [!quiz] Que répond-on à `In bocca al lupo!` ?
-> Traditionnellement `Crepi!` (ou `Crepi il lupo!`). Certaines régions répondent aussi `Viva il lupo!`.
+> [!quiz] Vous arrivez à un dîner à vingt heures. Que dites-vous ?
+> - [x] *Buonasera!*
+>   C'est le salut du soir.
+> - [ ] *Buonanotte!*
+>   On le dit en partant se coucher.
+> - [ ] *Buona giornata!*
+>   « Bonne journée », en partant.
+
+> [!quiz] Pourquoi dit-on *Ho trent'anni* et non *Sono trent'anni* ?
+> En italien, l'âge s'exprime avec le verbe *avere* (avoir) : littéralement « j'ai trente ans ». *Essere* est incorrect dans ce cas.
+
+> [!quiz] Quelle est la différence entre *Buonasera* et *Buonanotte* ?
+> *Buonasera* est un salut du soir, à l'arrivée. *Buonanotte* se dit uniquement en partant, avant d'aller dormir.
+
+> [!quiz] Comment vouvoyer poliment *Come ti chiami?* ?
+> On dit *Come si chiama?* : le pronom *Lei* entraîne le verbe à la 3ᵉ personne du singulier.
+
+> [!quiz] Que répond-on à *In bocca al lupo!* ?
+> Traditionnellement *Crepi!* (ou *Crepi il lupo!*). Beaucoup préfèrent aujourd'hui *Viva il lupo!*, plus tendre avec le loup.
 
 ## À retenir
 
-- `Ciao` est informel ; avec un inconnu ou un supérieur, utilisez `Buongiorno`, `Buonasera` ou `Salve`.
-- Le vouvoiement `Lei` fonctionne à la **3ᵉ personne du singulier**.
-- L'âge, la faim et la soif se disent avec **`avere`** : `Ho 30 anni`, `Ho fame`, `Ho sete`.
-- `Buonanotte` est un **au revoir** avant la nuit, pas un bonsoir.
-- `Prego` sert à répondre « de rien », à inviter quelqu'un à entrer ou à passer devant.
+- *Ciao* est informel ; avec un inconnu ou un supérieur, utilisez *Buongiorno*, *Buonasera* ou *Salve*.
+- Le vouvoiement *Lei* fonctionne à la **3ᵉ personne du singulier**.
+- L'âge, la faim et la soif se disent avec ***avere*** : *Ho 30 anni*, *Ho fame*, *Ho sete*.
+- *Buonanotte* est un **au revoir** avant la nuit, pas un bonsoir.
+- *Prego* sert à répondre « de rien », à inviter quelqu'un à entrer ou à passer devant.
